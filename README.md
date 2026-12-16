@@ -12,7 +12,7 @@ Private tracking repository for English subtitle QC, Whisper generation, and tim
 
 ## Disc 2 — Aichi Sky Expo Day 2 / Tour Finale (Mar 1, 2026)
 
-- `liella-7th-lovelimkv-subs-aichi-day2.ass` — Aichi Day 2 subtitle script generated via local `whisper-large-v3-mlx` with standardized `Clear Sans Bold` 70pt `MarginL/R = 60` styles, sample-exact synced intermissions & shared songs, and per-MC camera-cut + PCM audio-sync timing commits
+- `liella-7th-lovelimkv-subs-aichi-day2.ass` — Aichi Day 2 subtitle script (**MCs & Intermissions first**, 916 cues; songs deferred to follow-up pass), generated via local `whisper-large-v3-mlx` with standardized `Clear Sans Bold` 70pt `MarginL/R = 60` styles, sample-exact synced intermissions, and per-MC camera-cut + PCM audio-sync timing commits
 - `docs/aichi-day2-qc.md` — Aichi Day 2 QC overview, tour-finale notes, and 3-song setlist delta (mirrors [Aichi Day 2 Google Doc](https://docs.google.com/document/d/1jEP7gkKtq5MY1_9oCktKlSoCn2wMeZWpDLXDhDns9P0/edit))
 - `docs/aichi-day2-mc-timing-adjustments.md` — Full 278-item MC timing & audio-sync log across MC1, MC2, and MC3 + Curtain Calls
 

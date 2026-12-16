@@ -24,4 +24,4 @@
   - `M23. Jump Into the New World` (Ch27, `1:47:18–1:49:03`)
   - `EN3. UNIVERSE!!` (Ch36, `2:43:17–2:48:31`)
   - `EN4. TO BE CONTINUED` (Ch37, `2:48:31–2:51:39`)
-  - All other 26 shared songs (+ M25 Reprise + Ch39 Double Encore) synced via FFT envelope cross-correlation (`corr = 0.49–0.79`).
+  - All other 26 shared songs (+ M25 Reprise + Ch39 Double Encore) have pre-computed FFT envelope cross-correlation offsets (`corr = 0.49–0.79`) ready for the follow-up Songs pass; the active `.ass` currently contains **MCs & Intermissions only (916 cues)** so they can be reviewed cleanly first.
