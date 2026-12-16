@@ -1,0 +1,30 @@
+# Video & audio media (never commit)
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.webm
+*.m4v
+*.ts
+*.m2ts
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.opus
+
+# Generated previews, stills, and scratch renders
+stills/
+renders/
+build/
+tmp/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# OS / editor noise
+.DS_Store
+*.bak
+*.swp
+.vscode/
