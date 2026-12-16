@@ -2880,65 +2880,65 @@ Dialogue: 0,2:17:21.63,2:17:25.17,EN - Liella,,0,0,0,,{\be11\fad(50,50)}I don't 
 Dialogue: 0,2:17:21.63,2:17:25.17,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Heijoushin no mama no asu wa iya
 Dialogue: 0,2:17:25.33,2:17:28.50,EN - Liella,,0,0,0,,{\be11\fad(50,50)}I'll never let go of this pounding heartbeat
 Dialogue: 0,2:17:25.33,2:17:28.50,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Zutto hanasanai kono takanari
-Dialogue: 0,2:17:53.98,2:17:56.32,Kanon,,0,0,0,,Thank you for the encore!
-Dialogue: 0,2:17:56.32,2:18:04.29,Group,,0,0,0,,Thank you!
+Dialogue: 0,2:17:53.98,2:17:55.50,Kanon,,0,0,0,,Thank you for the encore!
+Dialogue: 0,2:17:55.50,2:18:01.90,Group,,0,0,0,,Thank you!
 Dialogue: 0,2:18:05.48,2:18:07.20,Keke,,0,0,0,,First off,
 Dialogue: 0,2:18:07.20,2:18:19.51,Keke,,0,0,0,,Um, thank you all so much for helping Keke pick the solo costumes and voting for them!
-Dialogue: 0,2:18:19.51,2:18:22.51,Group,,0,0,0,,Thank you so much!
-Dialogue: 0,2:18:22.51,2:18:29.51,Keke,,0,0,0,,Hey, this was the first time we showed everyone's solo costumes, right? Were they the ones you voted for?
-Dialogue: 0,2:18:31.51,2:18:32.51,Kanon,,0,0,0,,Thank you!
+Dialogue: 0,2:18:19.51,2:18:20.60,Group,,0,0,0,,Thank you so much!
+Dialogue: 0,2:18:22.51,2:18:30.90,Keke,,0,0,0,,Hey, this was the first time we showed everyone's solo costumes, right? Were they the ones you voted for?
+Dialogue: 0,2:18:30.90,2:18:32.51,Kanon,,0,0,0,,Thank you!
 Dialogue: 0,2:18:32.51,2:18:34.51,Keke,,0,0,0,,Anyone who says no?
-Dialogue: 0,2:18:34.51,2:18:35.51,Keke,,0,0,0,,They weren't
-Dialogue: 0,2:18:35.51,2:18:37.51,Kanon,,0,0,0,,Nope, nope
-Dialogue: 0,2:18:37.51,2:18:39.51,Sumire,,0,0,0,,You voted, so it's all okay!
+Dialogue: 0,2:18:34.51,2:18:35.90,Keke,,0,0,0,,They weren't
+Dialogue: 0,2:18:35.90,2:18:36.68,Kanon,,0,0,0,,Nope, nope
+Dialogue: 0,2:18:36.68,2:18:39.51,Sumire,,0,0,0,,You voted, so it's all okay!
 Dialogue: 0,2:18:39.51,2:18:41.51,Group,,0,0,0,,All okay!
 Dialogue: 0,2:18:42.51,2:18:47.51,Margarete,,0,0,0,,Isn't that great? Everyone got all their colours back safe and sound
 Dialogue: 0,2:18:47.51,2:18:51.27,Group,,0,0,0,,Thank you!
 Dialogue: 0,2:18:51.27,2:19:06.36,Margarete,,0,0,0,,Solos really are great. Solos are great as solos, but when the eleven of us line up side by side like this, it makes me think Liella! is great too, so I just can't pick which is better
-Dialogue: 0,2:19:06.36,2:19:09.36,Group,,0,0,0,,Right?
-Dialogue: 0,2:19:09.36,2:19:11.27,Kanon,,0,0,0,,Hey, Maru-chan
-Dialogue: 0,2:19:11.27,2:19:15.27,Kanon,,0,0,0,,Margarete-chan, your solo was the very first one, right?
+Dialogue: 0,2:19:06.36,2:19:08.60,Group,,0,0,0,,Right?
+Dialogue: 0,2:19:08.60,2:19:10.72,Kanon,,0,0,0,,Hey, Maru-chan
+Dialogue: 0,2:19:10.72,2:19:15.27,Kanon,,0,0,0,,Margarete-chan, your solo was the very first one, right?
 Dialogue: 0,2:19:13.93,2:19:15.60,Margarete,,0,0,0,,That's right!
 Dialogue: 0,2:19:15.60,2:19:20.27,Margarete,,0,0,0,,You didn't forget, did you?
 Dialogue: 0,2:19:18.13,2:19:20.27,Group,,0,0,0,,As if we would!
 Dialogue: 0,2:19:20.27,2:19:28.27,Margarete,,0,0,0,,No, seriously, I think everyone was great, but how was my performance? It was cool, wasn't it?
-Dialogue: 0,2:19:28.27,2:19:30.61,Kanon,,0,0,0,,It was a success!
-Dialogue: 0,2:19:30.61,2:19:32.48,Shiki,,0,0,0,,Can I say something?
+Dialogue: 0,2:19:28.27,2:19:29.56,Kanon,,0,0,0,,It was a success!
+Dialogue: 0,2:19:29.56,2:19:32.48,Shiki,,0,0,0,,Can I say something?
 Dialogue: 0,2:19:31.27,2:19:32.48,Kinako,,0,0,0,,What is it?
 Dialogue: 0,2:19:32.48,2:19:43.27,Shiki,,0,0,0,,So Margarete-chan, we were talking about this backstage earlier, but during the greetings, the opening MC, she was super quiet, this one
-Dialogue: 0,2:19:43.27,2:19:49.27,Shiki,,0,0,0,,Um, because she was debuting her solo, she was really nervous
-Dialogue: 0,2:19:49.27,2:19:52.80,Shiki,,0,0,0,,At the start, she was like this the whole time
+Dialogue: 0,2:19:43.27,2:19:48.60,Shiki,,0,0,0,,Um, because she was debuting her solo, she was really nervous
+Dialogue: 0,2:19:48.60,2:19:52.80,Shiki,,0,0,0,,At the start, she was like this the whole time
 Dialogue: 0,2:19:50.97,2:19:52.80,Margarete,,0,0,0,,That's not true!
 Dialogue: 0,2:19:52.80,2:19:55.27,Kanon,,0,0,0,,Margarete-chan's nervous
-Dialogue: 0,2:19:54.94,2:19:57.27,Sumire,,0,0,0,,So even Margarete-chan gets nervous
-Dialogue: 0,2:19:57.27,2:19:58.27,Chisato,,0,0,0,,You were cool!
-Dialogue: 0,2:19:58.27,2:20:00.88,Group,,0,0,0,,You were cool!
-Dialogue: 0,2:20:00.88,2:20:03.09,Margarete,,0,0,0,,Thank you
-Dialogue: 0,2:20:01.71,2:20:03.09,Keke,,0,0,0,,You were cool, Marumaru!
-Dialogue: 0,2:20:03.09,2:20:04.48,Margarete,,0,0,0,,Thanks! 
+Dialogue: 0,2:19:54.94,2:19:56.72,Sumire,,0,0,0,,So even Margarete-chan gets nervous
+Dialogue: 0,2:19:56.72,2:19:58.20,Chisato,,0,0,0,,You were cool!
+Dialogue: 0,2:19:58.20,2:19:59.65,Group,,0,0,0,,You were cool!
+Dialogue: 0,2:19:59.65,2:20:02.60,Margarete,,0,0,0,,Thank you
+Dialogue: 0,2:20:01.71,2:20:02.60,Keke,,0,0,0,,You were cool, Marumaru!
+Dialogue: 0,2:20:02.60,2:20:03.95,Margarete,,0,0,0,,Thanks! 
 Dialogue: 0,2:20:04.48,2:20:13.29,Mei,,0,0,0,,Everyone's solo songs were really great too, but isn't this the first time? Us being this close to all of you
-Dialogue: 0,2:20:13.29,2:20:16.76,Group,,0,0,0,,Right, you were all so close!
-Dialogue: 0,2:20:16.76,2:20:19.90,Mei,,0,0,0,,So close, all of you!
-Dialogue: 0,2:20:19.90,2:20:23.09,Group,,0,0,0,,The closest ever!
-Dialogue: 0,2:20:23.09,2:20:25.17,Mei,,0,0,0,,I'm so happy!\N{\4c&H470084&\3c&HB238F1&}Thank you so much!
-Dialogue: 0,2:20:25.17,2:20:34.01,Natsumi,,0,0,0,,And also, everyone, thank you for taking part in Natsumi's special project!
-Dialogue: 0,2:20:34.01,2:20:37.11,Group,,0,0,0,,Thank you!
-Dialogue: 0,2:20:37.11,2:20:38.68,Chisato,,0,0,0,,That's our OniNuts!
-Dialogue: 0,2:20:38.68,2:20:46.07,Natsumi,,0,0,0,,You all wrote the sparkle of your dreams on stars and circles and such
-Dialogue: 0,2:20:46.07,2:20:54.07,Natsumi,,0,0,0,,and earlier, I got a little peek at the sparkle of all your dreams in the video,
-Dialogue: 0,2:20:54.07,2:21:02.57,Natsumi,,0,0,0,,and everyone's dreams were sparkling so brightly that Natsumi wants to work even harder so she won't lose to them
-Dialogue: 0,2:21:02.57,2:21:10.15,Natsumi,,0,0,0,,Thank you-desuno!
+Dialogue: 0,2:20:13.29,2:20:16.15,Group,,0,0,0,,Right, you were all so close!
+Dialogue: 0,2:20:16.15,2:20:18.62,Mei,,0,0,0,,So close, all of you!
+Dialogue: 0,2:20:18.62,2:20:22.28,Group,,0,0,0,,The closest ever!
+Dialogue: 0,2:20:22.28,2:20:25.17,Mei,,0,0,0,,I'm so happy!\N{\4c&H470084&\3c&HB238F1&}Thank you so much!
+Dialogue: 0,2:20:25.17,2:20:33.00,Natsumi,,0,0,0,,And also, everyone, thank you for taking part in Natsumi's special project!
+Dialogue: 0,2:20:34.01,2:20:36.00,Group,,0,0,0,,Thank you!
+Dialogue: 0,2:20:37.11,2:20:38.05,Chisato,,0,0,0,,That's our OniNuts!
+Dialogue: 0,2:20:38.05,2:20:45.55,Natsumi,,0,0,0,,You all wrote the sparkle of your dreams on stars and circles and such
+Dialogue: 0,2:20:45.55,2:20:53.42,Natsumi,,0,0,0,,and earlier, I got a little peek at the sparkle of all your dreams in the video,
+Dialogue: 0,2:20:53.42,2:21:02.35,Natsumi,,0,0,0,,and everyone's dreams were sparkling so brightly that Natsumi wants to work even harder so she won't lose to them
+Dialogue: 0,2:21:02.35,2:21:08.25,Natsumi,,0,0,0,,Thank you-desuno!
 Dialogue: 0,2:21:10.15,2:21:16.28,Kanon,,0,0,0,,And so, I think we got this encore thanks to all of you calling out "Liella! Liella!",
 Dialogue: 0,2:21:16.28,2:21:19.96,Kanon,,0,0,0,,so we'd like to each say a few words again
-Dialogue: 0,2:21:19.96,2:21:25.63,Kanon,,0,0,0,,Please feel free to take a seat if you'd like
-Dialogue: 0,2:21:30.10,2:21:33.57,Kanon,,0,0,0,,Then let's start with Margarete-chan, please
+Dialogue: 0,2:21:19.96,2:21:24.35,Kanon,,0,0,0,,Please feel free to take a seat if you'd like
+Dialogue: 0,2:21:29.35,2:21:33.57,Kanon,,0,0,0,,Then let's start with Margarete-chan, please
 Dialogue: 0,2:21:32.10,2:21:33.57,Margarete,,0,0,0,,Ooookay!
 Dialogue: 0,2:21:36.01,2:21:38.91,Margarete,,0,0,0,,I'm gonna run for a sec
 Dialogue: 0,2:21:43.31,2:21:45.36,Margarete,,0,0,0,,Well, hey there, hello
 Dialogue: 0,2:21:45.36,2:21:46.78,Group,,0,0,0,,Hello?
 Dialogue: 0,2:21:46.78,2:21:51.12,Default,,0,0,0,,At the 6th, you came over to wipe away my tears,
-Dialogue: 0,2:21:51.12,2:21:56.74,Margarete,,0,0,0,,so this time I thought I'd come running over with a smile
-Dialogue: 0,2:21:53.82,2:21:56.74,Tomari,,0,0,0,,Thank you
+Dialogue: 0,2:21:51.12,2:21:54.80,Margarete,,0,0,0,,so this time I thought I'd come running over with a smile
+Dialogue: 0,2:21:53.82,2:21:54.80,Tomari,,0,0,0,,Thank you
 Dialogue: 0,2:21:56.74,2:22:00.02,Margarete,,0,0,0,,I've totally lost all my words, but
 Dialogue: 0,2:22:00.02,2:22:04.18,Margarete,,0,0,0,,today I kept making eye contact with Tomari, like, so often,
 Dialogue: 0,2:22:04.18,2:22:08.96,Margarete,,0,0,0,,and every time, I'd get all choked up
@@ -2946,7 +2946,7 @@ Dialogue: 0,2:22:08.04,2:22:08.96,Tomari,,0,0,0,,Eh, really?
 Dialogue: 0,2:22:08.96,2:22:12.10,Margarete,,0,0,0,,Yeah. For Margarete-chan, Tomari-chan
 Dialogue: 0,2:22:12.10,2:22:15.80,Margarete,,0,0,0,,is someone important and precious,
 Dialogue: 0,2:22:15.80,2:22:17.46,Margarete,,0,0,0,,someone she needs,
-Dialogue: 0,2:22:17.46,2:22:24.35,Margarete,,0,0,0,,and for me too, Saku is important, someone I need
+Dialogue: 0,2:22:17.46,2:22:22.25,Margarete,,0,0,0,,and for me too, Saku is important, someone I need
 Dialogue: 0,2:22:24.35,2:22:26.74,Margarete,,0,0,0,,Isn't this turning into a flash mob?
 Dialogue: 0,2:22:26.74,2:22:29.50,Margarete,,0,0,0,,It's like I'm about to confess or something, but
 Dialogue: 0,2:22:28.39,2:22:29.50,Tomari,,0,0,0,,Am I being confessed to?
@@ -2956,56 +2956,56 @@ Dialogue: 0,2:22:34.04,2:22:35.98,Margarete,,0,0,0,,and even when we're old gran
 Dialogue: 0,2:22:35.98,2:22:40.06,Margarete,,0,0,0,,I hope you'll always be by my side
 Dialogue: 0,2:22:40.06,2:22:41.28,Tomari,,0,0,0,,Me too
 Dialogue: 0,2:22:41.28,2:22:45.66,Margarete,,0,0,0,,Today I got to see so many of Saku's happy smiles,
-Dialogue: 0,2:22:45.66,2:22:49.68,Margarete,,0,0,0,,and more than anything, I want to tell you how happy that made me
-Dialogue: 0,2:22:48.50,2:22:49.68,Tomari,,0,0,0,,Thank you
-Dialogue: 0,2:22:49.68,2:22:53.78,Tomari,,0,0,0,,It's really because you were there, Yuina,
+Dialogue: 0,2:22:45.66,2:22:50.65,Margarete,,0,0,0,,and more than anything, I want to tell you how happy that made me
+Dialogue: 0,2:22:48.95,2:22:50.65,Tomari,,0,0,0,,Thank you
+Dialogue: 0,2:22:50.65,2:22:53.78,Tomari,,0,0,0,,It's really because you were there, Yuina,
 Dialogue: 0,2:22:53.14,2:22:53.78,Margarete,,0,0,0,,Thank you
 Dialogue: 0,2:22:53.78,2:22:55.70,Tomari,,0,0,0,,that I made it this far
 Dialogue: 0,2:22:55.70,2:22:57.59,Group,,0,0,0,,Thank you
-Dialogue: 0,2:23:00.36,2:23:02.98,Margarete,,0,0,0,,That's all I wanted to say
+Dialogue: 0,2:22:59.65,2:23:02.98,Margarete,,0,0,0,,That's all I wanted to say
 Dialogue: 0,2:23:02.98,2:23:06.02,Margarete,,0,0,0,,And everyone, thank you so much for all your cheers
 Dialogue: 0,2:23:06.02,2:23:09.18,Margarete,,0,0,0,,From here on, we'll keep opening the gate,
 Dialogue: 0,2:23:09.18,2:23:10.92,Margarete,,0,0,0,,and it carries on from tomorrow too,
 Dialogue: 0,2:23:10.92,2:23:15.68,Margarete,,0,0,0,,so I want to race through to the very end with these eleven, and with all twenty-two of us
 Dialogue: 0,2:23:15.68,2:23:16.68,Margarete,,0,0,0,,Thank you so much
 Dialogue: 0,2:23:19.76,2:23:20.64,Margarete,,0,0,0,,Thank you
-Dialogue: 0,2:23:20.64,2:23:24.75,Margarete,,0,0,0,,This was Yuina, playing Wien Margarete. Thank you!
+Dialogue: 0,2:23:20.64,2:23:23.35,Margarete,,0,0,0,,This was Yuina, playing Wien Margarete. Thank you!
 Dialogue: 0,2:23:31.39,2:23:33.62,Shiki,,0,0,0,,Okay, thank you
 Dialogue: 0,2:23:34.50,2:23:37.50,Shiki,,0,0,0,,Thank you for joining us today
-Dialogue: 0,2:23:38.50,2:23:41.50,Shiki,,0,0,0,,So, the 7th Live has begun,
-Dialogue: 0,2:23:42.50,2:23:47.50,Shiki,,0,0,0,,and really, without building the live together with all of you,
-Dialogue: 0,2:23:48.50,2:23:51.50,Shiki,,0,0,0,,we just can't picture it at all in rehearsals
-Dialogue: 0,2:23:52.50,2:23:55.50,Shiki,,0,0,0,,This time it was Yokohama Arena, but the scale of Yokohama Arena
+Dialogue: 0,2:23:39.00,2:23:41.80,Shiki,,0,0,0,,So, the 7th Live has begun,
+Dialogue: 0,2:23:41.80,2:23:48.00,Shiki,,0,0,0,,and really, without building the live together with all of you,
+Dialogue: 0,2:23:48.50,2:23:51.70,Shiki,,0,0,0,,we just can't picture it at all in rehearsals
+Dialogue: 0,2:23:51.70,2:23:55.50,Shiki,,0,0,0,,This time it was Yokohama Arena, but the scale of Yokohama Arena
 Dialogue: 0,2:23:55.50,2:23:58.38,Shiki,,0,0,0,,is impossible to picture in rehearsal
 Dialogue: 0,2:23:58.38,2:24:02.50,Shiki,,0,0,0,,Once the actual show started, there's this signature feature of Yokohama Arena,
-Dialogue: 0,2:24:02.50,2:24:06.50,Shiki,,0,0,0,,a path we can walk around on,
-Dialogue: 0,2:24:06.50,2:24:09.50,Default,,0,0,0,,and this time I got to go out on it,
+Dialogue: 0,2:24:03.18,2:24:05.75,Shiki,,0,0,0,,a path we can walk around on,
+Dialogue: 0,2:24:05.75,2:24:08.60,Default,,0,0,0,,and this time I got to go out on it,
 Dialogue: 0,2:24:09.50,2:24:11.50,Shiki,,0,0,0,,and I was so surprised
 Dialogue: 0,2:24:11.50,2:24:14.50,Shiki,,0,0,0,,I headed over to this side, to stage left,
 Dialogue: 0,2:24:14.50,2:24:18.50,Shiki,,0,0,0,,during "OPEN THE G☆TE!!!,"
 Dialogue: 0,2:24:18.50,2:24:24.50,Shiki,,0,0,0,,and the people on that side
 Dialogue: 0,2:24:24.50,2:24:30.50,Shiki,,0,0,0,,were cheering so hard right in front of my eyes
 Dialogue: 0,2:24:30.50,2:24:32.50,Shiki,,0,0,0,,I'm a sucker for that kind of thing,
-Dialogue: 0,2:24:32.50,2:24:35.50,Shiki,,0,0,0,,so I was really happy
-Dialogue: 0,2:24:35.50,2:24:38.50,Shiki,,0,0,0,,Even if their colour wasn't Shiki-chan's
-Dialogue: 0,2:24:38.50,2:24:40.50,Shiki,,0,0,0,,It wasn't Shiki-chan's, but
+Dialogue: 0,2:24:32.50,2:24:34.10,Shiki,,0,0,0,,so I was really happy
+Dialogue: 0,2:24:35.50,2:24:37.85,Shiki,,0,0,0,,Even if their colour wasn't Shiki-chan's
+Dialogue: 0,2:24:37.85,2:24:40.50,Shiki,,0,0,0,,It wasn't Shiki-chan's, but
 Dialogue: 0,2:24:40.50,2:24:43.13,Shiki,,0,0,0,,they were cheering like this,
-Dialogue: 0,2:24:43.13,2:24:46.13,Shiki,,0,0,0,,so, so hard
-Dialogue: 0,2:24:46.13,2:24:48.13,Shiki,,0,0,0,,Wow, that kind of thing,
-Dialogue: 0,2:24:48.13,2:24:50.13,Shiki,,0,0,0,,you can't know it in rehearsal
-Dialogue: 0,2:24:50.13,2:24:53.13,Shiki,,0,0,0,,Not that you can't know it, you just can't imagine it,
-Dialogue: 0,2:24:53.13,2:24:55.13,Shiki,,0,0,0,,so it got me a bit emotional
+Dialogue: 0,2:24:43.13,2:24:44.95,Shiki,,0,0,0,,so, so hard
+Dialogue: 0,2:24:46.13,2:24:47.55,Shiki,,0,0,0,,Wow, that kind of thing,
+Dialogue: 0,2:24:47.55,2:24:49.55,Shiki,,0,0,0,,you can't know it in rehearsal
+Dialogue: 0,2:24:49.55,2:24:52.60,Shiki,,0,0,0,,Not that you can't know it, you just can't imagine it,
+Dialogue: 0,2:24:52.60,2:24:55.13,Shiki,,0,0,0,,so it got me a bit emotional
 Dialogue: 0,2:24:55.13,2:24:56.13,Shiki,,0,0,0,,Like, really
-Dialogue: 0,2:24:56.13,2:24:58.13,Shiki,,0,0,0,,But this time, just this once,
-Dialogue: 0,2:24:58.13,2:25:00.13,Shiki,,0,0,0,,I really told myself I wouldn't cry, but
-Dialogue: 0,2:25:00.13,2:25:03.13,Default,,0,0,0,,you all really cheered for us with everything you had,
-Dialogue: 0,2:25:03.13,2:25:05.13,Shiki,,0,0,0,,thank you so much
-Dialogue: 0,2:25:05.13,2:25:07.13,Shiki,,0,0,0,,It really does reach us
-Dialogue: 0,2:25:07.13,2:25:10.13,Shiki,,0,0,0,,Thank you
-Dialogue: 0,2:25:10.13,2:25:13.13,Shiki,,0,0,0,,The 7th Livehas only just begun,
-Dialogue: 0,2:25:13.13,2:25:16.13,Shiki,,0,0,0,,so let's keep the excitement going together. Thank you!
-Dialogue: 0,2:25:16.13,2:25:18.89,Shiki,,0,0,0,,This was Wakana Okuma, playing Shiki Wakana
-Dialogue: 0,2:25:18.89,2:25:23.23,Shiki,,0,0,0,,Thank you
+Dialogue: 0,2:24:56.13,2:24:57.46,Shiki,,0,0,0,,But this time, just this once,
+Dialogue: 0,2:24:57.46,2:24:59.75,Shiki,,0,0,0,,I really told myself I wouldn't cry, but
+Dialogue: 0,2:24:59.75,2:25:03.13,Default,,0,0,0,,you all really cheered for us with everything you had,
+Dialogue: 0,2:25:03.13,2:25:04.26,Shiki,,0,0,0,,thank you so much
+Dialogue: 0,2:25:04.26,2:25:06.06,Shiki,,0,0,0,,It really does reach us
+Dialogue: 0,2:25:06.06,2:25:07.40,Shiki,,0,0,0,,Thank you
+Dialogue: 0,2:25:09.20,2:25:12.30,Shiki,,0,0,0,,The 7th Livehas only just begun,
+Dialogue: 0,2:25:12.30,2:25:15.94,Shiki,,0,0,0,,so let's keep the excitement going together. Thank you!
+Dialogue: 0,2:25:15.94,2:25:18.89,Shiki,,0,0,0,,This was Wakana Okuma, playing Shiki Wakana
+Dialogue: 0,2:25:18.89,2:25:20.50,Shiki,,0,0,0,,Thank you
 Dialogue: 0,2:25:23.23,2:25:24.13,Kinako,,0,0,0,,Okay!
 Dialogue: 0,2:25:25.23,2:25:27.23,Kinako,,0,0,0,,Thank you
 Dialogue: 0,2:25:27.23,2:25:30.23,Kinako,,0,0,0,,I'm Nozomi Suzuhara, playing Kinako Sakurakoji
@@ -3017,7 +3017,7 @@ Dialogue: 0,2:25:49.55,2:25:55.79,Kinako,,0,0,0,,This time, Kinako-chan was at t
 Dialogue: 0,2:25:55.79,2:25:59.15,Kinako,,0,0,0,,and I got to perform "Tekuteku Biyori"
 Dialogue: 0,2:25:59.15,2:26:02.55,Kinako,,0,0,0,,"Tekuteku Biyori" is a song
 Dialogue: 0,2:26:02.55,2:26:10.19,Kinako,,0,0,0,,that shows how Kinako-chan grew and became more dependable in the third season of the TV anime,
-Dialogue: 0,2:26:10.19,2:26:13.83,Kinako,,0,0,0,,so I was like, what do I do?
+Dialogue: 0,2:26:11.20,2:26:13.83,Kinako,,0,0,0,,so I was like, what do I do?
 Dialogue: 0,2:26:13.83,2:26:18.51,Kinako,,0,0,0,,At the 6th Live, there was "Egao no Promise,"
 Dialogue: 0,2:26:18.51,2:26:22.19,Kinako,,0,0,0,,and I got to do all kinds of songs with everyone,
 Dialogue: 0,2:26:22.19,2:26:24.67,Kinako,,0,0,0,,and I think Kinako-chan has grown so much,
@@ -3034,16 +3034,16 @@ Dialogue: 0,2:27:01.49,2:27:04.65,Kinako,,0,0,0,,so I can express even more of K
 Dialogue: 0,2:27:04.65,2:27:11.15,Kinako,,0,0,0,,and how bright and smiley and earnest and super cute she is,
 Dialogue: 0,2:27:11.15,2:27:16.65,Kinako,,0,0,0,,there's still one more show at Yokohama Arena and shows in Aichi too,
 Dialogue: 0,2:27:16.65,2:27:22.65,Kinako,,0,0,0,,so I want to do my best to show you an even more levelled-up, dependable Kinako-chan there
-Dialogue: 0,2:27:22.65,2:27:30.65,Kinako,,0,0,0,,Thank you for your continued support. Thank you so much
+Dialogue: 0,2:27:22.65,2:27:26.00,Kinako,,0,0,0,,Thank you for your continued support. Thank you so much
 Dialogue: 0,2:27:30.65,2:27:32.65,Sumire,,0,0,0,,Okay!
 Dialogue: 0,2:27:34.36,2:27:36.76,Sumire,,0,0,0,,I'm Naomi Payton, playing Sumire Heanna
 Dialogue: 0,2:27:36.76,2:27:38.62,Sumire,,0,0,0,,Today it's snowing,
 Dialogue: 0,2:27:38.62,2:27:41.40,Sumire,,0,0,0,,and despite the bad footing and the freezing cold,
 Dialogue: 0,2:27:41.40,2:27:44.28,Sumire,,0,0,0,,thank you so much for coming
 Dialogue: 0,2:27:47.59,2:27:53.43,Sumire,,0,0,0,,My honest feeling right now is, "Wow, the 7th Live already"
-Dialogue: 0,2:27:53.43,2:28:00.92,Sumire,,0,0,0,,From the 1st to the 7th, this year is the first gen's sixth year, I think?
-Dialogue: 0,2:28:00.92,2:28:04.29,Default,,0,0,0,,Sorry, I totally held up seven fingers
-Dialogue: 0,2:28:04.29,2:28:10.01,Sumire,,0,0,0,,Since it's our sixth year, there were so many setlist choices and moments
+Dialogue: 0,2:27:53.43,2:28:00.35,Sumire,,0,0,0,,From the 1st to the 7th, this year is the first gen's sixth year, I think?
+Dialogue: 0,2:28:00.35,2:28:03.30,Default,,0,0,0,,Sorry, I totally held up seven fingers
+Dialogue: 0,2:28:03.30,2:28:10.01,Sumire,,0,0,0,,Since it's our sixth year, there were so many setlist choices and moments
 Dialogue: 0,2:28:10.01,2:28:12.57,Sumire,,0,0,0,,that brought back all kinds of memories from our past lives
 Dialogue: 0,2:28:12.57,2:28:16.57,Sumire,,0,0,0,,and I thought, I really do love Liella!
 Dialogue: 0,2:28:16.57,2:28:19.67,Sumire,,0,0,0,,I love Liella!, and I love all of you,
@@ -3053,22 +3053,22 @@ Dialogue: 0,2:28:26.71,2:28:29.75,Sumire,,0,0,0,,Thank you so, so much for comin
 Dialogue: 0,2:28:29.75,2:28:33.61,Sumire,,0,0,0,,and for joining us on the stream
 Dialogue: 0,2:28:33.61,2:28:37.29,Sumire,,0,0,0,,Let's make more galaxy-class memories together
 Dialogue: 0,2:28:37.29,2:28:39.36,Sumire,,0,0,0,,Thank you so much
-Dialogue: 0,2:28:43.53,2:28:51.47,Keke,,0,0,0,,Everyone, thank you so much for joining us today for the first day of the 7th
-Dialogue: 0,2:28:51.47,2:28:53.28,Keke,,0,0,0,,Thank you so much
+Dialogue: 0,2:28:45.70,2:28:52.20,Keke,,0,0,0,,Everyone, thank you so much for joining us today for the first day of the 7th
+Dialogue: 0,2:28:52.20,2:28:53.50,Keke,,0,0,0,,Thank you so much
 Dialogue: 0,2:28:55.33,2:29:04.83,Keke,,0,0,0,,Um, was it the day before yesterday? When everyone could see their seats,
 Dialogue: 0,2:29:04.83,2:29:07.83,Keke,,0,0,0,,so many posts came flooding in
-Dialogue: 0,2:29:07.83,2:29:11.83,Keke,,0,0,0,,Like, "Where am I?"
-Dialogue: 0,2:29:11.83,2:29:15.83,Keke,,0,0,0,,"This spot is...", tons of those came flooding in
+Dialogue: 0,2:29:07.83,2:29:11.30,Keke,,0,0,0,,Like, "Where am I?"
+Dialogue: 0,2:29:11.30,2:29:15.83,Keke,,0,0,0,,"This spot is...", tons of those came flooding in
 Dialogue: 0,2:29:15.83,2:29:19.83,Keke,,0,0,0,,And the very first one I saw
 Dialogue: 0,2:29:19.83,2:29:23.83,Keke,,0,0,0,,was, like, somewhere, I'm not sure where,
 Dialogue: 0,2:29:23.83,2:29:28.83,Keke,,0,0,0,,but probably pretty high up,
-Dialogue: 0,2:29:28.83,2:29:36.83,Keke,,0,0,0,,and they wrote, "This seat... but just getting to see Liella! makes me happy"
+Dialogue: 0,2:29:29.95,2:29:36.83,Keke,,0,0,0,,and they wrote, "This seat... but just getting to see Liella! makes me happy"
 Dialogue: 0,2:29:36.83,2:29:43.83,Keke,,0,0,0,,I saw it, and I even screenshotted it
 Dialogue: 0,2:29:45.83,2:29:49.83,Keke,,0,0,0,,Everyone was like, "I'm here, I'm here"
 Dialogue: 0,2:29:49.83,2:29:52.83,Keke,,0,0,0,,"Wow, I can see so well!", "It's so easy to see!"
 Dialogue: 0,2:29:52.83,2:29:54.20,Keke,,0,0,0,,So many people wrote that
 Dialogue: 0,2:29:54.20,2:29:59.83,Keke,,0,0,0,,But when you're a bit high up, you'd definitely feel a bit down, right?
-Dialogue: 0,2:29:59.83,2:30:04.83,Keke,,0,0,0,,No, no, it's random, so for at least a moment,
+Dialogue: 0,2:30:00.60,2:30:04.83,Keke,,0,0,0,,No, no, it's random, so for at least a moment,
 Dialogue: 0,2:30:04.83,2:30:08.83,Keke,,0,0,0,,you'd think, "My luck this time...", right?
 Dialogue: 0,2:30:08.83,2:30:13.83,Keke,,0,0,0,,But they wrote, "I'm happy just to get to see you"
 Dialogue: 0,2:30:13.83,2:30:20.83,Keke,,0,0,0,,So when I saw it, I took the screenshot thinking, "No, this time we're going to come super, super close!"
@@ -3077,13 +3077,13 @@ Dialogue: 0,2:30:26.21,2:30:30.21,Keke,,0,0,0,,"Could you see okay? Everyone?"
 Dialogue: 0,2:30:32.21,2:30:38.21,Keke,,0,0,0,,The one thing I want to say here too,
 Dialogue: 0,2:30:38.21,2:30:40.21,Keke,,0,0,0,,the one thing I want to say
 Dialogue: 0,2:30:40.21,2:30:46.21,Keke,,0,0,0,,is that I'm happy just to get to see you all too!
-Dialogue: 0,2:30:46.21,2:30:48.21,Keke,,0,0,0,,I feel the same way!
-Dialogue: 0,2:30:49.21,2:30:52.21,Keke,,0,0,0,,Thank you! I'm so happy!
-Dialogue: 0,2:30:52.82,2:31:07.42,Keke,,0,0,0,,So, today, the first day, it's been such a long time since a Liella! live, it felt like it'd been ages,
+Dialogue: 0,2:30:46.21,2:30:48.55,Keke,,0,0,0,,I feel the same way!
+Dialogue: 0,2:30:48.55,2:30:51.45,Keke,,0,0,0,,Thank you! I'm so happy!
+Dialogue: 0,2:30:54.95,2:31:07.42,Keke,,0,0,0,,So, today, the first day, it's been such a long time since a Liella! live, it felt like it'd been ages,
 Dialogue: 0,2:31:07.42,2:31:14.62,Keke,,0,0,0,,so I'm so happy to see everyone at a Liella! live again after so long. That's all I want to say
 Dialogue: 0,2:31:14.62,2:31:23.30,Keke,,0,0,0,,And I can see everyone up top properly too, and I got to come close this time too, so I'm happy
-Dialogue: 0,2:31:23.30,2:31:30.22,Keke,,0,0,0,,So that's how happy I am today
-Dialogue: 0,2:31:30.22,2:31:36.07,Keke,,0,0,0,,This was Liyuu, playing Tang Keke. Thank you for today
+Dialogue: 0,2:31:25.00,2:31:30.22,Keke,,0,0,0,,So that's how happy I am today
+Dialogue: 0,2:31:30.22,2:31:34.40,Keke,,0,0,0,,This was Liyuu, playing Tang Keke. Thank you for today
 Dialogue: 0,2:31:41.04,2:31:45.18,Kanon,,0,0,0,,Okay! Thank you so much!
 Dialogue: 0,2:31:45.18,2:31:51.89,Kanon,,0,0,0,,Once again, thank you for joining the 7th Live at Yokohama Arena and on the stream
 Dialogue: 0,2:31:51.89,2:31:53.61,Kanon,,0,0,0,,Liella!'s lives...
@@ -3091,7 +3091,7 @@ Dialogue: 0,2:31:53.61,2:31:58.19,Kanon,,0,0,0,,Liella! has the image of doing l
 Dialogue: 0,2:31:58.19,2:32:02.39,Kanon,,0,0,0,,so thinking about it that way, it feels like it's been a while
 Dialogue: 0,2:32:02.39,2:32:05.27,Kanon,,0,0,0,,When we were rehearsing too,
 Dialogue: 0,2:32:05.27,2:32:07.54,Kanon,,0,0,0,,we'd be like, "It's been a while, huh,"
-Dialogue: 0,2:32:07.54,2:32:10.45,Kanon,,0,0,0,,and some of you noticed too,
+Dialogue: 0,2:32:08.50,2:32:10.45,Kanon,,0,0,0,,and some of you noticed too,
 Dialogue: 0,2:32:10.45,2:32:14.49,Kanon,,0,0,0,,there were a few songs here and there like, "How many years ago was this one?"
 Dialogue: 0,2:32:14.49,2:32:17.29,Kanon,,0,0,0,,Not saying which ones, though
 Dialogue: 0,2:32:17.29,2:32:18.63,Kanon,,0,0,0,,There's all kinds
@@ -3110,14 +3110,14 @@ Dialogue: 0,2:32:44.07,2:32:44.91,Kanon,,0,0,0,,How do I put it
 Dialogue: 0,2:32:44.91,2:32:47.01,Kanon,,0,0,0,,Even while we're dancing,
 Dialogue: 0,2:32:47.01,2:32:49.91,Kanon,,0,0,0,,and we've got the whole setlist memorized,
 Dialogue: 0,2:32:49.91,2:32:51.73,Kanon,,0,0,0,,we're like, "What's the next song again?"
-Dialogue: 0,2:32:51.73,2:32:57.02,Kanon,,0,0,0,,Our heads go all whoa, and it's such a happy thing
-Dialogue: 0,2:32:57.02,2:33:01.57,Kanon,,0,0,0,,So, especially with this theme, "Fly! Music World,"
+Dialogue: 0,2:32:51.73,2:32:56.48,Kanon,,0,0,0,,Our heads go all whoa, and it's such a happy thing
+Dialogue: 0,2:32:56.48,2:33:01.57,Kanon,,0,0,0,,So, especially with this theme, "Fly! Music World,"
 Dialogue: 0,2:33:01.57,2:33:03.55,Kanon,,0,0,0,,well, Yuigaoka Girls' High School
-Dialogue: 0,2:33:03.55,2:33:06.05,Kanon,,0,0,0,,is a school that treasures music,
-Dialogue: 0,2:33:06.05,2:33:10.43,Kanon,,0,0,0,,and music really is so much fun,
-Dialogue: 0,2:33:10.43,2:33:12.97,Kanon,,0,0,0,,It's fun by nature, but
-Dialogue: 0,2:33:12.97,2:33:16.67,Kanon,,0,0,0,,I play Kanon,
-Dialogue: 0,2:33:16.67,2:33:19.89,Kanon,,0,0,0,,and Kanon is a girl who took a really long time
+Dialogue: 0,2:33:03.55,2:33:06.46,Kanon,,0,0,0,,is a school that treasures music,
+Dialogue: 0,2:33:06.46,2:33:09.84,Kanon,,0,0,0,,and music really is so much fun,
+Dialogue: 0,2:33:09.84,2:33:12.97,Kanon,,0,0,0,,It's fun by nature, but
+Dialogue: 0,2:33:12.97,2:33:16.04,Kanon,,0,0,0,,I play Kanon,
+Dialogue: 0,2:33:16.04,2:33:19.89,Kanon,,0,0,0,,and Kanon is a girl who took a really long time
 Dialogue: 0,2:33:19.89,2:33:22.35,Kanon,,0,0,0,,to get back that feeling of fun,
 Dialogue: 0,2:33:22.35,2:33:25.01,Kanon,,0,0,0,,so that idea that music is so much fun,
 Dialogue: 0,2:33:25.01,2:33:28.77,Kanon,,0,0,0,,that core of it... it's our 7th, but
@@ -3126,13 +3126,13 @@ Dialogue: 0,2:33:31.31,2:33:33.69,Kanon,,0,0,0,,brings back the very beginning
 Dialogue: 0,2:33:33.69,2:33:37.59,Kanon,,0,0,0,,It was the kind of live that made me think again, "This is fun," "It's fun thanks to everyone"
 Dialogue: 0,2:33:37.59,2:33:39.55,Kanon,,0,0,0,,It was that kind of live, really
 Dialogue: 0,2:33:39.55,2:33:46.09,Kanon,,0,0,0,,Like Li-chan said too, thank you so much to those up close and those up top
-Dialogue: 0,2:33:46.09,2:33:49.84,Kanon,,0,0,0,,Did you have fun?
+Dialogue: 0,2:33:46.09,2:33:47.40,Kanon,,0,0,0,,Did you have fun?
 Dialogue: 0,2:33:49.84,2:33:51.14,Kanon,,0,0,0,,Thank you!
 Dialogue: 0,2:33:51.14,2:33:54.77,Kanon,,0,0,0,,Today, the distance between you and us felt even closer than usual,
 Dialogue: 0,2:33:54.77,2:33:56.05,Kanon,,0,0,0,,and I was really happy
 Dialogue: 0,2:33:56.05,2:33:58.43,Kanon,,0,0,0,,Please come hang out at a Liella! live again
 Dialogue: 0,2:33:58.43,2:33:59.39,Kanon,,0,0,0,,Thank you so much
-Dialogue: 0,2:33:59.39,2:34:06.12,Kanon,,0,0,0,,This was Sayuri Date, playing Kanon Shibuya! Let's meet again!
+Dialogue: 0,2:33:59.39,2:34:02.40,Kanon,,0,0,0,,This was Sayuri Date, playing Kanon Shibuya! Let's meet again!
 Dialogue: 0,2:34:06.12,2:34:08.43,Chisato,,0,0,0,,Okay!
 Dialogue: 0,2:34:08.43,2:34:13.17,Chisato,,0,0,0,,Everyone who joined us at the venue and on the stream, thank you so much
 Dialogue: 0,2:34:13.17,2:34:17.91,Chisato,,0,0,0,,More than anything, that we safely made it to the first day of the 7th
@@ -3140,11 +3140,11 @@ Dialogue: 0,2:34:17.91,2:34:23.79,Chisato,,0,0,0,,and got to see you all like th
 Dialogue: 0,2:34:23.79,2:34:29.75,Chisato,,0,0,0,,I'm hoping you feel the same happiness, but
 Dialogue: 0,2:34:29.75,2:34:32.95,Chisato,,0,0,0,,with us this close, you can't help but mention it, right?
 Dialogue: 0,2:34:32.95,2:34:34.83,Chisato,,0,0,0,,How physically close we are
-Dialogue: 0,2:34:34.83,2:34:40.13,Chisato,,0,0,0,,Even for everyone up top, from how it felt to us,
+Dialogue: 0,2:34:35.95,2:34:40.13,Chisato,,0,0,0,,Even for everyone up top, from how it felt to us,
 Dialogue: 0,2:34:40.13,2:34:42.77,Chisato,,0,0,0,,you were way closer than usual
 Dialogue: 0,2:34:42.77,2:34:47.21,Chisato,,0,0,0,,And for those of you in the arena seats, if something rolled over, you could pick it up
 Dialogue: 0,2:34:47.21,2:34:49.65,Chisato,,0,0,0,,It was really that close
-Dialogue: 0,2:34:49.65,2:34:55.19,Chisato,,0,0,0,,Usually, when we come near you on the trolleys,
+Dialogue: 0,2:34:50.48,2:34:55.19,Chisato,,0,0,0,,Usually, when we come near you on the trolleys,
 Dialogue: 0,2:34:55.19,2:34:58.15,Chisato,,0,0,0,,we can hear lots of your voices,
 Dialogue: 0,2:34:58.15,2:35:02.09,Chisato,,0,0,0,,but even more than that, even with my ears covered like this,
 Dialogue: 0,2:35:02.09,2:35:04.11,Chisato,,0,0,0,,it broke right through,
@@ -3155,7 +3155,7 @@ Dialogue: 0,2:35:17.57,2:35:20.93,Chisato,,0,0,0,,There's just one thing I wante
 Dialogue: 0,2:35:20.93,2:35:28.50,Chisato,,0,0,0,,Are there people who saw a Liella! live in person for the first time?
 Dialogue: 0,2:35:28.50,2:35:31.05,Chisato,,0,0,0,,There are quite a few of you
 Dialogue: 0,2:35:31.05,2:35:32.37,Group,,0,0,0,,I'm so happy
-Dialogue: 0,2:35:32.37,2:35:37.11,Chisato,,0,0,0,,Thank you!
+Dialogue: 0,2:35:32.37,2:35:33.80,Chisato,,0,0,0,,Thank you!
 Dialogue: 0,2:35:37.11,2:35:42.33,Chisato,,0,0,0,,Like Sayu mentioned earlier, there were some pretty old songs,
 Dialogue: 0,2:35:42.33,2:35:47.09,Chisato,,0,0,0,,and some of you might have thought "Oh! It's a new song!"
 Dialogue: 0,2:35:47.09,2:35:53.35,Chisato,,0,0,0,,so when you get home, if there was a song you heard for the first time,
@@ -3166,90 +3166,90 @@ Dialogue: 0,2:36:02.11,2:36:06.85,Chisato,,0,0,0,,I'd be so happy if it gives yo
 Dialogue: 0,2:36:06.85,2:36:10.81,Chisato,,0,0,0,,Whether you're only here today or coming to later shows too,
 Dialogue: 0,2:36:10.81,2:36:16.03,Chisato,,0,0,0,,I'd be so happy if today was a really fun day for you
 Dialogue: 0,2:36:16.03,2:36:18.03,Chisato,,0,0,0,,Let's meet again with smiles
-Dialogue: 0,2:36:18.03,2:36:25.59,Default,,0,0,0,,This was Nako Misaki, playing Chisato Arashi
+Dialogue: 0,2:36:18.03,2:36:20.30,Default,,0,0,0,,This was Nako Misaki, playing Chisato Arashi
 Dialogue: 0,2:36:25.59,2:36:27.96,Ren,,0,0,0,,Okay!
 Dialogue: 0,2:36:27.96,2:36:29.56,Ren,,0,0,0,,Thank you
 Dialogue: 0,2:36:29.56,2:36:33.56,Ren,,0,0,0,,I wanted to ask something
 Dialogue: 0,2:36:32.23,2:36:33.56,Group,,0,0,0,,What?
 Dialogue: 0,2:36:33.56,2:36:36.64,Ren,,0,0,0,,Camera folks, definitely don't film this, okay?
-Dialogue: 0,2:36:36.64,2:36:39.56,Ren,,0,0,0,,Today, there were songs like this, so anyone
-Dialogue: 0,2:36:39.56,2:36:41.56,Ren,,0,0,0,,who heard one for the first time,
+Dialogue: 0,2:36:36.64,2:36:38.98,Ren,,0,0,0,,Today, there were songs like this, so anyone
+Dialogue: 0,2:36:38.98,2:36:41.56,Ren,,0,0,0,,who heard one for the first time,
 Dialogue: 0,2:36:41.56,2:36:43.56,Ren,,0,0,0,,or found out a song like that existed?
 Dialogue: 0,2:36:43.56,2:36:45.56,Group,,0,0,0,,I wanna know, I wanna know
 Dialogue: 0,2:36:45.56,2:36:47.56,Group,,0,0,0,,Whoa!
 Dialogue: 0,2:36:47.56,2:36:49.85,Ren,,0,0,0,,Amazing! That's a surprise!
 Dialogue: 0,2:36:49.85,2:36:51.56,Group,,0,0,0,,Thank you
-Dialogue: 0,2:36:51.56,2:36:54.26,Ren,,0,0,0,,They're good songs, right?
-Dialogue: 0,2:36:54.26,2:36:59.56,Ren,,0,0,0,,I want you to listen to them when you get home
-Dialogue: 0,2:36:55.56,2:36:59.56,Keke,,0,0,0,,Give them a listen!
-Dialogue: 0,2:36:59.56,2:37:02.93,Ren,,0,0,0,,It was a song I'd always wanted to do, 
-Dialogue: 0,2:37:02.93,2:37:08.14,Ren,,0,0,0,,so getting to perform it close to all of you was so much fun. 
-Dialogue: 0,2:37:08.14,2:37:16.01,Ren,,0,0,0,,And, well, the costumes are a bit different, but somehow everyone's hairstyles ended up changing.
+Dialogue: 0,2:36:51.56,2:36:52.90,Ren,,0,0,0,,They're good songs, right?
+Dialogue: 0,2:36:54.26,2:36:58.36,Ren,,0,0,0,,I want you to listen to them when you get home
+Dialogue: 0,2:36:55.56,2:36:58.36,Keke,,0,0,0,,Give them a listen!
+Dialogue: 0,2:36:58.36,2:37:02.42,Ren,,0,0,0,,It was a song I'd always wanted to do, 
+Dialogue: 0,2:37:02.42,2:37:08.14,Ren,,0,0,0,,so getting to perform it close to all of you was so much fun. 
+Dialogue: 0,2:37:08.14,2:37:14.80,Ren,,0,0,0,,And, well, the costumes are a bit different, but somehow everyone's hairstyles ended up changing.
 Dialogue: 0,2:37:16.01,2:37:19.11,Ren,,0,0,0,,This one right now is the "Aspire" costume,
-Dialogue: 0,2:37:19.11,2:37:23.75,Ren,,0,0,0,,and today, all of us got to wear it together
+Dialogue: 0,2:37:19.11,2:37:22.30,Ren,,0,0,0,,and today, all of us got to wear it together
 Dialogue: 0,2:37:23.75,2:37:32.69,Ren,,0,0,0,,I truly felt from the bottom of my heart how happy it makes me to do a live with all eleven of us
 Dialogue: 0,2:37:32.69,2:37:41.51,Ren,,0,0,0,,It's because of all your support that we can shine on stage while having fun, so please keep supporting
 Dialogue: 0,2:37:41.51,2:37:46.47,Ren,,0,0,0,,Liella! from here on. It was so much fun. Thank you so much
-Dialogue: 0,2:37:46.47,2:37:49.91,Ren,,0,0,0,,This was Nagisa Aoyama, playing Ren Hazuki
+Dialogue: 0,2:37:46.47,2:37:48.60,Ren,,0,0,0,,This was Nagisa Aoyama, playing Ren Hazuki
 Dialogue: 0,2:37:53.20,2:37:58.20,Mei,,0,0,0,,I'm Akane Yabushima, playing Mei Yoneme. Thank you for today
 Dialogue: 0,2:37:58.20,2:38:03.20,Mei,,0,0,0,,This live was just packed with so much, it was a whirlwind
 Dialogue: 0,2:38:03.20,2:38:08.20,Mei,,0,0,0,,Heart-pounding excitement, for us too, but with all of you feeling that excitement too,
 Dialogue: 0,2:38:08.20,2:38:12.20,Mei,,0,0,0,,I think we were able to make it a fun time the whole way through, and
 Dialogue: 0,2:38:12.20,2:38:19.20,Mei,,0,0,0,,performing as eleven individuals in the solo songs
-Dialogue: 0,2:38:19.20,2:38:22.20,Mei,,0,0,0,,is different from performing as Liella!,
-Dialogue: 0,2:38:22.20,2:38:26.20,Mei,,0,0,0,,and seeing each person's solo song and performance again,
-Dialogue: 0,2:38:26.20,2:38:31.20,Mei,,0,0,0,,everyone's so full of personality, each with their own charm,
+Dialogue: 0,2:38:19.20,2:38:22.64,Mei,,0,0,0,,is different from performing as Liella!,
+Dialogue: 0,2:38:22.64,2:38:26.72,Mei,,0,0,0,,and seeing each person's solo song and performance again,
+Dialogue: 0,2:38:26.72,2:38:31.20,Mei,,0,0,0,,everyone's so full of personality, each with their own charm,
 Dialogue: 0,2:38:31.20,2:38:37.20,Mei,,0,0,0,,and I felt all over again what a wonderful presence each member of Liella! is
 Dialogue: 0,2:38:37.20,2:38:40.26,Mei,,0,0,0,,And I think everyone who came here,
 Dialogue: 0,2:38:40.26,2:38:45.20,Mei,,0,0,0,,and everyone watching on the stream, could feel that too
 Dialogue: 0,2:38:45.20,2:38:49.20,Mei,,0,0,0,,It was a day where I really felt all over again that Liella! is awesome,
-Dialogue: 0,2:38:49.20,2:38:56.20,Mei,,0,0,0,,that it's great, that it's the best
-Dialogue: 0,2:38:56.20,2:39:00.20,Mei,,0,0,0,,How each person approaches their song,
-Dialogue: 0,2:39:00.20,2:39:03.20,Mei,,0,0,0,,how they approach the character they play,
-Dialogue: 0,2:39:03.20,2:39:07.20,Mei,,0,0,0,,I've watched that attitude from closer than anyone,
-Dialogue: 0,2:39:07.20,2:39:12.20,Mei,,0,0,0,,so I have so much respect for them, and I've learned a lot too
-Dialogue: 0,2:39:12.20,2:39:16.20,Mei,,0,0,0,,From here on, as a colourful group of eleven,
+Dialogue: 0,2:38:49.20,2:38:55.35,Mei,,0,0,0,,that it's great, that it's the best
+Dialogue: 0,2:38:55.35,2:38:59.45,Mei,,0,0,0,,How each person approaches their song,
+Dialogue: 0,2:38:59.45,2:39:02.65,Mei,,0,0,0,,how they approach the character they play,
+Dialogue: 0,2:39:02.65,2:39:06.95,Mei,,0,0,0,,I've watched that attitude from closer than anyone,
+Dialogue: 0,2:39:06.95,2:39:11.48,Mei,,0,0,0,,so I have so much respect for them, and I've learned a lot too
+Dialogue: 0,2:39:11.48,2:39:16.20,Mei,,0,0,0,,From here on, as a colourful group of eleven,
 Dialogue: 0,2:39:16.20,2:39:19.20,Mei,,0,0,0,,I want us to make Liella! bigger and bigger
-Dialogue: 0,2:39:19.20,2:39:21.20,Mei,,0,0,0,,That's what I want
-Dialogue: 0,2:39:21.20,2:39:23.20,Mei,,0,0,0,,I had a ridiculously fun time
-Dialogue: 0,2:39:23.20,2:39:25.11,Mei,,0,0,0,,Did you all have fun?
+Dialogue: 0,2:39:19.20,2:39:20.14,Mei,,0,0,0,,That's what I want
+Dialogue: 0,2:39:20.14,2:39:22.62,Mei,,0,0,0,,I had a ridiculously fun time
+Dialogue: 0,2:39:22.62,2:39:25.11,Mei,,0,0,0,,Did you all have fun?
 Dialogue: 0,2:39:27.20,2:39:29.20,Mei,,0,0,0,,That's all I need
 Dialogue: 0,2:39:29.20,2:39:31.20,Mei,,0,0,0,,Thank you for today
 Dialogue: 0,2:39:35.08,2:39:36.85,Natsumi,,0,0,0,,Okay!
 Dialogue: 0,2:39:36.85,2:39:39.00,Natsumi,,0,0,0,,Thank you
 Dialogue: 0,2:39:39.00,2:39:43.00,Natsumi,,0,0,0,,Thank you for joining us today at the venue and on the stream
-Dialogue: 0,2:39:44.00,2:39:48.13,Natsumi,,0,0,0,,I'm going to ask you all one question,
-Dialogue: 0,2:39:48.13,2:39:51.00,Natsumi,,0,0,0,,and I'm sure everyone's answer will be different,
-Dialogue: 0,2:39:51.00,2:39:55.00,Natsumi,,0,0,0,,so please answer with your own
-Dialogue: 0,2:39:55.00,2:39:56.00,Natsumi,,0,0,0,,Here we go
+Dialogue: 0,2:39:44.00,2:39:47.42,Natsumi,,0,0,0,,I'm going to ask you all one question,
+Dialogue: 0,2:39:47.42,2:39:51.00,Natsumi,,0,0,0,,and I'm sure everyone's answer will be different,
+Dialogue: 0,2:39:51.00,2:39:54.20,Natsumi,,0,0,0,,so please answer with your own
+Dialogue: 0,2:39:54.20,2:39:56.00,Natsumi,,0,0,0,,Here we go
 Dialogue: 0,2:39:56.00,2:40:00.00,Natsumi,,0,0,0,,Everyone, where did you come from for this live?
 Dialogue: 0,2:40:00.00,2:40:02.00,Natsumi,,0,0,0,,Country or region, either's fine
-Dialogue: 0,2:40:02.00,2:40:04.00,Natsumi,,0,0,0,,Wait, wait, don't jump the gun
-Dialogue: 0,2:40:04.00,2:40:05.00,Natsumi,,0,0,0,,Wait for me, wait for me
+Dialogue: 0,2:40:02.00,2:40:03.00,Natsumi,,0,0,0,,Wait, wait, don't jump the gun
+Dialogue: 0,2:40:03.00,2:40:05.00,Natsumi,,0,0,0,,Wait for me, wait for me
 Dialogue: 0,2:40:05.00,2:40:06.00,Natsumi,,0,0,0,,Here we go, here we go
-Dialogue: 0,2:40:06.00,2:40:08.00,Natsumi,,0,0,0,,It's "wait for me," okay?
-Dialogue: 0,2:40:08.00,2:40:10.18,Natsumi,,0,0,0,,Here we go, ready, go
-Dialogue: 0,2:40:14.05,2:40:15.00,Group,,0,0,0,,I can't tell!
-Dialogue: 0,2:40:15.00,2:40:18.00,Natsumi,,0,0,0,,Well, I figured that would happen
+Dialogue: 0,2:40:06.00,2:40:06.90,Natsumi,,0,0,0,,It's "wait for me," okay?
+Dialogue: 0,2:40:06.90,2:40:10.18,Natsumi,,0,0,0,,Here we go, ready, go
+Dialogue: 0,2:40:13.30,2:40:14.42,Group,,0,0,0,,I can't tell!
+Dialogue: 0,2:40:14.42,2:40:17.20,Natsumi,,0,0,0,,Well, I figured that would happen
 Dialogue: 0,2:40:18.00,2:40:21.00,Natsumi,,0,0,0,,Lots of you from Yokohama, though
-Dialogue: 0,2:40:21.00,2:40:23.00,Natsumi,,0,0,0,,Lots of Yokohama, huh
-Dialogue: 0,2:40:23.00,2:40:24.00,Natsumi,,0,0,0,,There were lots of Yokohama,
+Dialogue: 0,2:40:21.00,2:40:22.22,Natsumi,,0,0,0,,Lots of Yokohama, huh
+Dialogue: 0,2:40:22.22,2:40:24.00,Natsumi,,0,0,0,,There were lots of Yokohama,
 Dialogue: 0,2:40:24.00,2:40:27.00,Natsumi,,0,0,0,,but I'm sure tons and tons of you
 Dialogue: 0,2:40:27.00,2:40:31.00,Natsumi,,0,0,0,,came from regions other than Yokohama too
 Dialogue: 0,2:40:31.00,2:40:33.00,Natsumi,,0,0,0,,For these two hours today,
-Dialogue: 0,2:40:33.00,2:40:36.00,Natsumi,,0,0,0,,two and a half hours,
-Dialogue: 0,2:40:36.00,2:40:38.00,Natsumi,,0,0,0,,two to just under three hours,
-Dialogue: 0,2:40:38.00,2:40:43.20,Natsumi,,0,0,0,,you spent your time and money to come all this way,
+Dialogue: 0,2:40:33.00,2:40:34.85,Natsumi,,0,0,0,,two and a half hours,
+Dialogue: 0,2:40:34.85,2:40:37.34,Natsumi,,0,0,0,,two to just under three hours,
+Dialogue: 0,2:40:37.34,2:40:43.20,Natsumi,,0,0,0,,you spent your time and money to come all this way,
 Dialogue: 0,2:40:43.20,2:40:48.40,Natsumi,,0,0,0,,and people who'd normally never cross paths in everyday life
 Dialogue: 0,2:40:48.40,2:40:52.50,Natsumi,,0,0,0,,are gathered at this venue, Yokohama Arena, and this moment
 Dialogue: 0,2:40:52.50,2:40:58.30,Natsumi,,0,0,0,,feels so precious, such a time to be grateful for,
 Dialogue: 0,2:40:58.30,2:41:04.70,Natsumi,,0,0,0,,and that we, Liella!, can be the kind of presence that you'd put your other precious things on the line for,
 Dialogue: 0,2:41:04.70,2:41:09.86,Natsumi,,0,0,0,,that you'd want to come see and share time with,
 Dialogue: 0,2:41:09.86,2:41:12.14,Natsumi,,0,0,0,,makes me so happy
-Dialogue: 0,2:41:12.14,2:41:16.92,Natsumi,,0,0,0,,We want to keep working hard so we can give back
+Dialogue: 0,2:41:12.85,2:41:16.92,Natsumi,,0,0,0,,We want to keep working hard so we can give back
 Dialogue: 0,2:41:16.92,2:41:21.28,Natsumi,,0,0,0,,even more than the power we get from all of you
-Dialogue: 0,2:41:21.28,2:41:27.34,Natsumi,,0,0,0,,Everyone in Liella! has the dream of delivering our songs to everyone around the world,
-Dialogue: 0,2:41:27.34,2:41:34.68,Natsumi,,0,0,0,,and to reach that goal, all of you who crossed paths here today,
+Dialogue: 0,2:41:21.28,2:41:29.10,Natsumi,,0,0,0,,Everyone in Liella! has the dream of delivering our songs to everyone around the world,
+Dialogue: 0,2:41:29.10,2:41:34.68,Natsumi,,0,0,0,,and to reach that goal, all of you who crossed paths here today,
 Dialogue: 0,2:41:34.68,2:41:38.86,Natsumi,,0,0,0,,if you spread the circle of Liella! wherever each of you are,
 Dialogue: 0,2:41:38.86,2:41:43.56,Natsumi,,0,0,0,,I think our circle will spread even further around the world
 Dialogue: 0,2:41:43.56,2:41:46.96,Natsumi,,0,0,0,,So we'll give back what you've given us,
@@ -3261,10 +3261,10 @@ Dialogue: 0,2:41:58.74,2:42:02.44,Natsumi,,0,0,0,,so that the Liella! Natsumi lo
 Dialogue: 0,2:42:02.44,2:42:04.62,Natsumi,,0,0,0,,I'll keep working hard,
 Dialogue: 0,2:42:04.62,2:42:07.50,Natsumi,,0,0,0,,so please keep supporting Liella!
 Dialogue: 0,2:42:07.50,2:42:11.94,Natsumi,,0,0,0,,This was Aya Emori, playing Natsumi Onitsuka. Thank you all so much for coming!
-Dialogue: 0,2:42:11.94,2:42:15.04,Natsumi,,0,0,0,,Let's meet again
-Dialogue: 0,2:42:15.04,2:42:17.41,Natsumi,,0,0,0,,Thank you
+Dialogue: 0,2:42:11.94,2:42:13.60,Natsumi,,0,0,0,,Let's meet again
+Dialogue: 0,2:42:15.04,2:42:16.10,Natsumi,,0,0,0,,Thank you
 Dialogue: 0,2:42:17.41,2:42:19.38,Tomari,,0,0,0,,Okay!
-Dialogue: 0,2:42:20.38,2:42:23.38,Tomari,,0,0,0,,Thank you
+Dialogue: 0,2:42:20.38,2:42:21.90,Tomari,,0,0,0,,Thank you
 Dialogue: 0,2:42:23.38,2:42:30.38,Tomari,,0,0,0,,Before the live and during this MC, I've been listening to everyone's MCs
 Dialogue: 0,2:42:30.38,2:42:34.38,Tomari,,0,0,0,,and thinking the whole time about what I'd say,
 Dialogue: 0,2:42:34.38,2:42:40.38,Tomari,,0,0,0,,but I have so much I want to say that I really can't put it together
@@ -3273,71 +3273,71 @@ Dialogue: 0,2:42:43.38,2:42:46.38,Tomari,,0,0,0,,To all of you who always suppor
 Dialogue: 0,2:42:46.38,2:42:50.38,Tomari,,0,0,0,,and everyone in Liella! who always supports me right by my side,
 Dialogue: 0,2:42:50.38,2:42:52.38,Tomari,,0,0,0,,thank you so much, always
 Dialogue: 0,2:42:54.38,2:42:56.38,Tomari,,0,0,0,,Thank you
-Dialogue: 0,2:42:57.15,2:43:00.25,Tomari,,0,0,0,,Really, thank you, and
-Dialogue: 0,2:43:00.25,2:43:03.25,Tomari,,0,0,0,,because you're all here, because you're all here,
+Dialogue: 0,2:42:57.15,2:42:59.04,Tomari,,0,0,0,,Really, thank you, and
+Dialogue: 0,2:42:59.04,2:43:03.25,Tomari,,0,0,0,,because you're all here, because you're all here,
 Dialogue: 0,2:43:03.25,2:43:08.25,Tomari,,0,0,0,,I'm really able to stand here
 Dialogue: 0,2:43:08.25,2:43:11.25,Tomari,,0,0,0,,Really... Ugh, no, no
-Dialogue: 0,2:43:11.25,2:43:13.25,Group,,0,0,0,,Take your time, it's okay
-Dialogue: 0,2:43:13.25,2:43:15.50,Tomari,,0,0,0,,No, I'm really okay, but
+Dialogue: 0,2:43:11.25,2:43:12.48,Group,,0,0,0,,Take your time, it's okay
+Dialogue: 0,2:43:12.48,2:43:15.50,Tomari,,0,0,0,,No, I'm really okay, but
 Dialogue: 0,2:43:15.50,2:43:21.25,Tomari,,0,0,0,,um, really, I feel like I'm usually
 Dialogue: 0,2:43:21.25,2:43:23.25,Tomari,,0,0,0,,pretty chatty in MCs,
 Dialogue: 0,2:43:23.25,2:43:27.25,Tomari,,0,0,0,,but today I really don't know what to say,
 Dialogue: 0,2:43:27.25,2:43:29.25,Tomari,,0,0,0,,I'm just so overwhelmed
 Dialogue: 0,2:43:29.25,2:43:33.25,Tomari,,0,0,0,,But, hmm, um
-Dialogue: 0,2:43:33.25,2:43:37.25,Tomari,,0,0,0,,I thought again how glad I am that I joined Liella!
-Dialogue: 0,2:43:37.25,2:43:40.25,Tomari,,0,0,0,,So really, thank you
+Dialogue: 0,2:43:33.25,2:43:36.62,Tomari,,0,0,0,,I thought again how glad I am that I joined Liella!
+Dialogue: 0,2:43:36.62,2:43:39.29,Tomari,,0,0,0,,So really, thank you
 Dialogue: 0,2:43:46.84,2:43:55.94,Tomari,,0,0,0,,From here on... Oh, I'll ask one thing, so if you're okay with it, could you answer with Tomari-chan's usual line?
 Dialogue: 0,2:43:57.32,2:43:58.12,Tomari,,0,0,0,,Here I go
 Dialogue: 0,2:43:58.90,2:44:02.08,Tomari,,0,0,0,,Will you stay by Liella!'s side from now on too?
 Dialogue: 0,2:44:03.26,2:44:05.89,Audience,,0,0,0,,Agree!
 Dialogue: 0,2:44:05.89,2:44:08.24,Tomari,,0,0,0,,Thank you. Please keep supporting us
-Dialogue: 0,2:44:08.24,2:44:16.10,Tomari,,0,0,0,,This was Sakura Sakakura, playing Tomari Onitsuka. Thank you so much
+Dialogue: 0,2:44:08.24,2:44:11.40,Tomari,,0,0,0,,This was Sakura Sakakura, playing Tomari Onitsuka. Thank you so much
 Dialogue: 0,2:44:16.10,2:44:18.10,Tomari,,0,0,0,,Thank you
 Dialogue: 0,2:44:20.50,2:44:22.34,Tomari,,0,0,0,,Oh, thanks, thanks
-Dialogue: 0,2:44:22.34,2:44:27.34,Group,,0,0,0,,Such a sweet big sister
+Dialogue: 0,2:44:24.85,2:44:26.70,Group,,0,0,0,,Such a sweet big sister
 Dialogue: 0,2:44:27.34,2:44:33.34,Kanon,,0,0,0,,Once again, getting to do a live with all eleven of us is such a happy thing,
-Dialogue: 0,2:44:33.34,2:44:38.34,Kanon,,0,0,0,,and like some of us said in the MC earlier,
+Dialogue: 0,2:44:34.35,2:44:38.34,Kanon,,0,0,0,,and like some of us said in the MC earlier,
 Dialogue: 0,2:44:38.34,2:44:44.34,Kanon,,0,0,0,,it's really thanks to all of you, so many people, that we get chances like this,
 Dialogue: 0,2:44:44.34,2:44:50.34,Kanon,,0,0,0,,and thankfully, some of you are meeting us for the first time, and lots of you aren't,
 Dialogue: 0,2:44:50.34,2:44:57.34,Kanon,,0,0,0,,and making one more memory each time really isn't something to take for granted, and it makes me so happy
 Dialogue: 0,2:44:57.34,2:44:59.27,Kanon,,0,0,0,,Thank you so much, always
-Dialogue: 0,2:45:04.72,2:45:08.72,Kanon,,0,0,0,,Thank you
+Dialogue: 0,2:45:05.50,2:45:07.08,Kanon,,0,0,0,,Thank you
 Dialogue: 0,2:45:08.72,2:45:12.72,Kanon,,0,0,0,,Okay, and so, since this is Music World
-Dialogue: 0,2:45:12.72,2:45:16.72,Kanon,,0,0,0,,Right? Music World
+Dialogue: 0,2:45:13.80,2:45:15.70,Kanon,,0,0,0,,Right? Music World
 Dialogue: 0,2:45:16.72,2:45:18.72,Kanon,,0,0,0,,Music World
 Dialogue: 0,2:45:18.72,2:45:20.53,Sumire,,0,0,0,,Music World
-Dialogue: 0,2:45:20.53,2:45:22.72,Group,,0,0,0,,Music World
-Dialogue: 0,2:45:22.72,2:45:24.72,Group,,0,0,0,,Music World
-Dialogue: 0,2:45:24.72,2:45:26.72,Natsumi,,0,0,0,,A world of music!
+Dialogue: 0,2:45:20.53,2:45:21.05,Group,,0,0,0,,Music World
+Dialogue: 0,2:45:21.05,2:45:22.80,Group,,0,0,0,,Music World
+Dialogue: 0,2:45:22.80,2:45:26.20,Natsumi,,0,0,0,,A world of music!
 Dialogue: 0,2:45:27.94,2:45:28.72,Natsumi,,0,0,0,,Mei
-Dialogue: 0,2:45:28.72,2:45:30.72,Natsumi,,0,0,0,,Mei
-Dialogue: 0,2:45:30.72,2:45:32.72,Natsumi,,0,0,0,,A world of music
-Dialogue: 0,2:45:32.72,2:45:34.72,Natsumi,,0,0,0,,Mei?
-Dialogue: 0,2:45:34.72,2:45:38.72,Natsumi,,0,0,0,,Mei, are you smiling from the bottom of your heart-desuno?
-Dialogue: 0,2:45:38.72,2:45:40.72,Ren,,0,0,0,,Please, cheer up
-Dialogue: 0,2:45:40.72,2:45:41.72,Sumire,,0,0,0,,What a face!
-Dialogue: 0,2:45:41.72,2:45:42.98,Group,,0,0,0,,Mei-chan
+Dialogue: 0,2:45:28.72,2:45:29.32,Natsumi,,0,0,0,,Mei
+Dialogue: 0,2:45:29.32,2:45:32.01,Natsumi,,0,0,0,,A world of music
+Dialogue: 0,2:45:32.72,2:45:34.20,Natsumi,,0,0,0,,Mei?
+Dialogue: 0,2:45:34.20,2:45:37.18,Natsumi,,0,0,0,,Mei, are you smiling from the bottom of your heart-desuno?
+Dialogue: 0,2:45:38.72,2:45:40.05,Ren,,0,0,0,,Please, cheer up
+Dialogue: 0,2:45:40.05,2:45:41.16,Sumire,,0,0,0,,What a face!
+Dialogue: 0,2:45:41.16,2:45:42.98,Group,,0,0,0,,Mei-chan
 Dialogue: 0,2:45:42.98,2:45:43.72,Ren,,0,0,0,,Mei-san
 Dialogue: 0,2:45:43.72,2:45:44.72,Group,,0,0,0,,Mei-chan
-Dialogue: 0,2:45:44.72,2:45:46.72,Natsumi,,0,0,0,,Tomari!
-Dialogue: 0,2:45:46.72,2:45:47.80,Sumire,,0,0,0,,Mei-chan? Mei?
+Dialogue: 0,2:45:44.72,2:45:46.20,Natsumi,,0,0,0,,Tomari!
+Dialogue: 0,2:45:46.20,2:45:47.80,Sumire,,0,0,0,,Mei-chan? Mei?
 Dialogue: 0,2:45:47.80,2:45:51.10,Sumire,,0,0,0,,Mei-chan, you're a school idol, right? On stage, it's smiles, smiles!
 Dialogue: 0,2:45:51.10,2:45:52.10,Mei,,0,0,0,,Oh, right
 Dialogue: 0,2:45:54.60,2:45:56.60,Chisato,,0,0,0,,Music World
 Dialogue: 0,2:45:57.40,2:46:01.40,Keke,,0,0,0,,Music World... It's Music World because everyone's here, really
-Dialogue: 0,2:46:04.74,2:46:06.40,Kanon,,0,0,0,,Well, it's the encore, after all, so
+Dialogue: 0,2:46:02.70,2:46:06.40,Kanon,,0,0,0,,Well, it's the encore, after all, so
 Dialogue: 0,2:46:06.40,2:46:10.40,Kanon,,0,0,0,,sorry for this kind of energy during the encore, I really apologize
 Dialogue: 0,2:46:10.40,2:46:12.40,Kanon,,0,0,0,,But once again, with all of you,
 Dialogue: 0,2:46:12.40,2:46:15.45,Kanon,,0,0,0,,this world of fun music, together,
 Dialogue: 0,2:46:15.45,2:46:17.40,Kanon,,0,0,0,,we want to do it again,
 Dialogue: 0,2:46:17.40,2:46:20.12,Kanon,,0,0,0,,so will you all come with us?
 Dialogue: 0,2:46:22.40,2:46:23.40,Kanon,,0,0,0,,Thank you!
-Dialogue: 0,2:46:23.40,2:46:27.16,Kanon,,0,0,0,,Then everyone, please, please stand up from your seats
-Dialogue: 0,2:46:27.16,2:46:29.06,Chisato,,0,0,0,,Thank you
+Dialogue: 0,2:46:23.40,2:46:26.00,Kanon,,0,0,0,,Then everyone, please, please stand up from your seats
+Dialogue: 0,2:46:27.16,2:46:28.35,Chisato,,0,0,0,,Thank you
 Dialogue: 0,2:46:29.06,2:46:33.40,Default,,0,0,0,,Then everyone, there's only a little bit left, but
 Dialogue: 0,2:46:33.40,2:46:35.64,Default,,0,0,0,,will you enjoy it with us?
 Dialogue: 0,2:46:37.40,2:46:38.40,Default,,0,0,0,,Thank you!
-Dialogue: 0,2:46:38.40,2:46:41.21,Default,,0,0,0,,Here it is, please have a listen
+Dialogue: 0,2:46:39.10,2:46:41.21,Default,,0,0,0,,Here it is, please have a listen
 Dialogue: 0,2:46:54.35,2:46:58.08,EN - Nako,,0,0,0,,{\be11\fad(50,50)}Let the melody you gave me
 Dialogue: 0,2:46:54.35,2:46:58.08,JP - Nako,,0,0,0,,{\be11\fad(50,50)}Kimi ga kureta merodi
 Dialogue: 0,2:46:58.55,2:47:02.91,EN - Sayu,,0,0,0,,{\be11\fad(50,50)}And my song come together
@@ -3406,9 +3406,9 @@ Dialogue: 0,2:50:55.75,2:51:00.39,EN - Liella,,0,0,0,,{\be11\fad(50,50)}So I'm g
 Dialogue: 0,2:50:55.75,2:51:00.39,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Haruka tooku mezasunda
 Dialogue: 0,2:51:00.43,2:51:14.12,EN - Liella,,0,0,0,,{\be11\fad(50,50)}I heard it; now, let's hold hands and run towards the future
 Dialogue: 0,2:51:00.43,2:51:14.12,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Kikoete kita yo saa kakedasou te o tsunaide mirai e
-Dialogue: 0,2:51:37.37,2:51:41.11,Sumire,,0,0,0,,Thank you so much for making today such a wonderful memory!
-Dialogue: 0,2:51:41.11,2:51:43.51,Sumire,,0,0,0,,This is our last song. Please listen!
-Dialogue: 0,2:51:43.51,2:51:45.95,Sumire,,0,0,0,,Day 1!
+Dialogue: 0,2:51:37.37,2:51:40.44,Sumire,,0,0,0,,Thank you so much for making today such a wonderful memory!
+Dialogue: 0,2:51:40.44,2:51:43.45,Sumire,,0,0,0,,This is our last song. Please listen!
+Dialogue: 0,2:51:43.45,2:51:45.95,Sumire,,0,0,0,,Day 1!
 Dialogue: 0,2:51:45.93,2:51:51.12,EN - Liyuu,,0,0,0,,{\be11\fad(50,50)}From the gap between the clouds shines a ray of sunshine
 Dialogue: 0,2:51:45.93,2:51:51.12,JP - Liyuu,,0,0,0,,{\be11\fad(50,50)}Kumo no sukima ni hitosuji sasu hikari
 Dialogue: 0,2:51:51.44,2:51:57.29,EN - Kuma,,0,0,0,,{\be11\fad(50,50)}With a light step, I jump over the puddles
@@ -3498,7 +3498,7 @@ Dialogue: 0,2:54:47.06,2:54:52.55,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Iroasena
 Dialogue: 0,2:54:53.01,2:54:57.66,EN - Liella,,0,0,0,,{\be11\fad(50,50)}Let's start it together now
 Dialogue: 0,2:54:53.01,2:54:57.66,JP - Liella,,0,0,0,,{\be11\fad(50,50)}Issho ni ima hajimeyou
 Dialogue: 0,2:55:20.86,2:55:31.06,Group,,0,0,0,,Thank you!
-Dialogue: 0,2:55:31.06,2:55:33.87,Kanon,,0,0,0,,Thank you so much!
+Dialogue: 0,2:55:32.70,2:55:33.87,Kanon,,0,0,0,,Thank you so much!
 Dialogue: 0,2:55:33.87,2:55:37.06,Kanon,,0,0,0,,Everyone, did you have fun today?
 Dialogue: 0,2:55:39.06,2:55:39.88,Kanon,,0,0,0,,Thank you!
 Dialogue: 0,2:55:39.88,2:55:42.32,Kanon,,0,0,0,,And so, and so, today you've been with
@@ -3515,25 +3515,25 @@ Dialogue: 0,2:56:11.34,2:56:14.68,Natsumi,,0,0,0,,Aya Emori, as Natsumi Onitsuka
 Dialogue: 0,2:56:14.68,2:56:18.45,Tomari,,0,0,0,,and Sakura Sakakura, as Tomari Onitsuka!
 Dialogue: 0,2:56:20.06,2:56:21.96,Kanon,,0,0,0,,That's all
 Dialogue: 0,2:56:21.96,2:56:27.23,Group,,0,0,0,,from Liella!
-Dialogue: 0,2:56:28.47,2:56:31.15,Group,,0,0,0,,Thank you!
-Dialogue: 0,2:56:32.97,2:56:34.47,Kanon,,0,0,0,,Hang on, the stream
+Dialogue: 0,2:56:28.47,2:56:29.80,Group,,0,0,0,,Thank you!
+Dialogue: 0,2:56:32.30,2:56:34.47,Kanon,,0,0,0,,Hang on, the stream
 Dialogue: 0,2:56:34.47,2:56:35.47,Kanon,,0,0,0,,The stream, the stream
 Dialogue: 0,2:56:35.47,2:56:37.47,Kanon,,0,0,0,,Everyone on the stream too
-Dialogue: 0,2:56:37.47,2:56:40.47,Kanon,,0,0,0,,Thank you to everyone on the stream too!
-Dialogue: 0,2:56:40.47,2:56:42.47,Kanon,,0,0,0,,Thanks!
+Dialogue: 0,2:56:37.47,2:56:39.55,Kanon,,0,0,0,,Thank you to everyone on the stream too!
+Dialogue: 0,2:56:39.55,2:56:41.90,Kanon,,0,0,0,,Thanks!
 Dialogue: 0,2:56:42.47,2:56:44.47,Group,,0,0,0,,Thank you!
 Dialogue: 0,2:56:44.47,2:56:46.47,Group,,0,0,0,,Thank you!
-Dialogue: 0,2:56:48.47,2:56:50.95,Group,,0,0,0,,Thank you!
-Dialogue: 0,2:56:52.96,2:56:55.76,Kanon,,0,0,0,,Thank you so much!
-Dialogue: 0,2:56:55.76,2:56:58.96,Chisato,,0,0,0,,We can see you, everyone!
+Dialogue: 0,2:56:48.47,2:56:51.10,Group,,0,0,0,,Thank you!
+Dialogue: 0,2:56:51.10,2:56:55.05,Kanon,,0,0,0,,Thank you so much!
+Dialogue: 0,2:56:55.05,2:56:58.96,Chisato,,0,0,0,,We can see you, everyone!
 Dialogue: 0,2:56:58.96,2:57:01.93,Tomari,,0,0,0,,Thank you to everyone up top too!
 Dialogue: 0,2:57:01.93,2:57:06.33,Kanon,,0,0,0,,Thank you!
-Dialogue: 0,2:57:06.33,2:57:10.40,Kanon,,0,0,0,,So, shall we finish with a "see you"?
-Dialogue: 0,2:57:10.40,2:57:12.94,Default,,0,0,0,,Everyone, please come see Liella! again!
-Dialogue: 0,2:57:12.94,2:57:13.84,Kanon,,0,0,0,,Ready, set
-Dialogue: 0,2:57:13.84,2:57:20.11,Group,,0,0,0,,See you!
-Dialogue: 0,2:57:20.11,2:57:30.72,Group,,0,0,0,,Thank you so much!
-Dialogue: 0,2:57:30.72,2:57:31.98,Chisato,,0,0,0,,Let's meet again!
+Dialogue: 0,2:57:07.90,2:57:10.40,Kanon,,0,0,0,,So, shall we finish with a "see you"?
+Dialogue: 0,2:57:10.40,2:57:12.42,Default,,0,0,0,,Everyone, please come see Liella! again!
+Dialogue: 0,2:57:12.42,2:57:13.84,Kanon,,0,0,0,,Ready, set
+Dialogue: 0,2:57:13.84,2:57:16.20,Group,,0,0,0,,See you!
+Dialogue: 0,2:57:20.11,2:57:30.20,Group,,0,0,0,,Thank you so much!
+Dialogue: 0,2:57:30.20,2:57:31.98,Chisato,,0,0,0,,Let's meet again!
 Dialogue: 0,2:57:31.98,2:57:34.46,Group,,0,0,0,,See you!
 Dialogue: 0,2:57:34.46,2:57:36.50,Ren,,0,0,0,,Thank you so much!
 Dialogue: 0,2:57:36.50,2:57:41.10,Group,,0,0,0,,See you!
