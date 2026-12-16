@@ -2,12 +2,26 @@
 
 Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1gEX9iS9bwPH27FzlkyIs_5EEsQ/edit?tab=t.5cym90251gx4) (and all 29 nested song subtabs) in the QC Google Doc.
 
-## Core Translation Principles
+## Core Translation Principles & Official Lyric Reference
 
-- **Translate for Liella! fans, not dictionaries:** Prioritize emotional resonance and readable/singable English flow over literal or positional Japanese word order.
-- **Flow over literal matching:** Reorder clauses naturally, drop redundant physical/filler words (e.g., *"with our legs we'll jump"*), and adapt Japanese idioms (`sono yubi tomare`, `migi kara taoshite ike`) into natural English.
-- **Watch the `kasanaru` / `kasaneru` trap (4 songs):** Avoid mechanical *"overlapping"* for hearts, voices, footsteps, or melodies coming together. Prefer *"connect,"* *"come together,"* *"beat as one,"* *"fall in step,"* or *"sync"* (matching EN2 *Aspire* `2:16:14.10` and EN3 `2:46:58.55`).
-- **Fix ML inversions & script bugs first:** Several songs have inverted meanings (M03, M09, M22, EN2), homophone/spelling blunders (M08), and untranslated/swapped EN-JP tracks (M04, M16).
+- **Official Japanese Lyrics Reference:** Always cross-check ambiguous romaji against official Japanese kanji lyrics on the [Love Live! Wiki](https://love-live.fandom.com/wiki/Main_Page) to prevent homophone blunders (e.g., M08 `ひび割れて` "cracked" vs. `日々` "days", M05 `不可`, EN2 `信じてたいや`).
+- **Translate for Liella! fans, not dictionaries:** Prioritize emotional resonance, character voice, and readable/singable English flow over literal or positional Japanese word order.
+- **Maintain consistent themes & motifs across songs:** Keep recurring Liella! lyrical motifs consistent in tone and imagery across the entire setlist.
+- **Fix ML inversions & script bugs first:** Catch inverted meanings (M03, M08, M09, M22, EN2) and raw JP / swapped-track bugs (M04, M16) before stylistic polish.
+
+## Recurring Lyrical Motifs & Consistency Guide
+
+| Japanese Motif | Freq. | Current Renderings in ASS | Recommended Consistent Direction |
+|---|---|---|---|
+| **重なる / 重ねる (kasanaru / kasaneru)** | 11× (7 songs) | *"overlapping" (×4!), "join", "blend", "touched", "connection", "come together"* | Never use mechanical "overlapping" for hearts, voices, footsteps, or melodies. Standardize on warm connection phrasing: "come together," "connect," "sync," "beat as one," or "fall in step" (matching EN2 Aspire 2:16:14 & EN3 2:46:58). |
+| **ときめき (tokimeki)** | 8× (5 songs) | *"excitement", "happiness", "joy", "spark of radiance"* | Keep distinct from plain `wakuwaku` ("excitement") — lean into the signature Love Live! feeling: "thrill," "flutter," "heart-racing spark," or "rush of joy." |
+| **きらめき / きらり (kirameki / kirari)** | ~28× (10+ songs) | *"sparkle", "twinkle", "radiance", "shine", "glistening"* | Keep a bright, lyrical register ("sparkle," "shine," "dazzle"); avoid stiff "spark of radiance" or childish reduplication like "sparkle-sparkle." |
+| **繋ぐ / 繋がる (tsunagu / tsunagaru)** | 7× (6 songs) | *"connects us", "being connected to you", "Connect it"* | Keep human and warm: "connect," "bind us," "hold hands," "our bond." |
+| **大好き (daisuki)** | 16× (11 songs) | *"what I 'love'", "how you felt about me", "our feels", "I love doing what I do"* | Keep direct and sincere ("love" / "what we love") — don't water down to "feels" or awkward past-tense romance when singing about loving music and each other. |
+| **駆け出す / 走り出す (kakedasu / hashiridasu)** | 12× (6 songs) | *"Start running forward", "Get moving", "race forth", "carry on"* | Keep forward momentum punchy and natural: "take off running," "race forward," "sprint ahead" (avoid archaic "race forth" or flat "carry on"). |
+| **全力 / 精一杯 (zenryoku / seiippai)** | 6× (4 songs) | *"Put everything into it", "because that's all we can do" (wrong!)* | Always passionate and wholehearted: "with everything we've got," "going all out," "giving it our all." |
+| **ひとつになる (hitotsu ni naru)** | 4× (3 songs) | *"become one", "always be as one", "together as one"* | Standardize on "as one" / "together as one" (echoing 6th Live "Let's be ONE"). |
+| **風 (kaze)** | 10+× (7 songs) | *"wind", "breeze"* | Match song energy consistently: "wind" for driving anthems (OPEN THE G☆TE!!!, Over Over, WE WILL!!, Superstar!!, Mirai no Oto ga Kikoeru); "breeze" for gentle/sunny tracks (Utopia Magic, Musubiha, Tekuteku Biyori). |
 
 ## Setlist Overview
 
@@ -51,7 +65,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Upbeat tour opener / adventure anthem — energetic, bright, forward-looking.*
 - **Summary:** Overall solid, mostly minor flow polishes and one broken enjambment at 0:05:00. Any edits here must be mirrored to M25 Reprise (1:50:51–1:54:35).
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:03:33.36 | *Tadoritsuita basho ni wa "hoshi☆" no sain* | *And when we arrive at the place there will be a "star☆" sign* | Clunky literal phrasing ("arrive at the place"); loses adventure sparkle. | *Where we land, a shining "star☆" marks the spot* |
 | 0:03:37.01 | *Shuppatsu surunda konpasu ga sashita "daisuki" tte hougaku e* | *I'm setting off towards where my compass points, towards the path of what I "love"* | Wordy (81 chars) and repeats "towards". | *Setting off where my compass points—straight toward what I "love"* |
@@ -68,7 +82,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Breezy, warm rooftop afternoon — cozy, affectionate, daydreamy.*
 - **Summary:** Contains a classic literal idiom blunder ("Let me stop your fingers"), a typo ("feels"), and a robotic subject-verb error ("number of precious treasures are").
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:07:28.08 | *Kimi to utau okujou wa yuutopia* | *Singing with you on the roof-top feels like utopia* | Hyphenated "roof-top" typo. | *Singing with you on the rooftop feels like utopia* |
 | 0:07:55.65 | *Daisuki tte koe ni daseba* | *If you told me how you felt about me,* | Turns shared joy ("saying out loud how much we love it") into awkward past-tense romance. | *Just say "I love this" out loud, and* |
@@ -85,7 +99,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Joyful, soaring signature Liella! dream anthem.*
 - **Summary:** Inverted meaning right at the start ("it's not fun to not know"!), "with good greed", and a romaji spacing typo.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:22:17.19 | *Shiranai no tte tanoshii ne!* | *...And it's not fun to not know!* | COMPLETELY INVERTED MEANING! "Shiranai no tte tanoshii ne!" means not knowing IS what makes it fun! | *...And not knowing is what makes it fun!* |
 | 0:22:34.72 | *Nande dekinai no kana sono kimochi ga kagi sa* | *I wonder if it can or can't be done, but that feeling is the key* | Wordy and garbled. | *"Why can't I do it?"—that feeling is the key* |
@@ -103,7 +117,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Punchy, playful, high-energy underclassmen pep song.*
 - **Summary:** Has a broken parenthesis, a JP line mistakenly put on the EN style (with a romaji typo), swapped EN lines across Emo/Yuina, and spaced hyphens.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:26:29.19 | *Okujou de hanete uoomingu appu* | *Jumping around on the rooftop - warming up!* | Spaced hyphen instead of em dash (same at 0:27:35.49). | *Bouncing around on the rooftop—warming up!* |
 | 0:26:34.13 | *(reberu o ageyou)* | *Let's raise the level)* | Missing opening parenthesis + literal "raise the level". | (Let's level up!) |
@@ -120,11 +134,11 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Playful yet proud classical-pop solo — Margarete discovering the pure joy of singing.*
 - **Summary:** Multiple textbook ML traps ("overlapping down to the rests", "breathing is gaining a faster speed and my mouth is strangely relaxed", mangled heat/fuka section).
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:39:31.81–0:39:37.34 | *Suki no kimochi wa ikimono nakayoku shite / Zenshin de jaretetai uta wa* | *Love is a living thing, I want to befriend it and play with it / With my whole self. That's what singing is to me* | Choppy split and slightly clunky ("befriend it and play with it"). | *My love for music is alive—I want to get close / And lose my whole self playing with song* |
-| 0:40:33.49–0:40:42.81 | *Atsusa wa samashi nagara ga choudo ii no / Nan ni mo mienaku nattara mou / Fuka fuka fuka* | *It's best to let the heat cool down until you can no longer see anything / If you lose sight of everything, then you've gone too far / I won't, I won't, I won't* | Mangled clause boundary + "Fuka" (不可 = no-go/unacceptable) mistranslated as "I won't". | *Keep the passion cool enough to stay sharp / Losing sight of everything around you? / No way, no-go, off-limits!* |
-| 0:40:52.27 | *Kyuufu made kasanetai* | *Even overlapping down to the rests* | Same mechanical `kasaneru` = "overlapping" trap! In music, sharing even the rests means breathing in total sync. | *Syncing together even through the silent rests* |
+| 0:40:33.49–0:40:42.81 | *熱さは冷ましながらが ちょうどいいの / 何にも見えなくなったらもう 不可 不可 不可* | *It's best to let the heat cool down until you can no longer see anything / If you lose sight of everything, then you've gone too far / I won't, I won't, I won't* | Official JP confirms `不可 不可 不可` ("no-go / unacceptable"), NOT "I won't", plus mangled clause boundary. | *Keep the passion cool enough to stay sharp / Losing sight of everything around you? / No way, no-go, off-limits!* |
+| 0:40:52.27 | *休符まで重ねたい (Kyuufu made kasanetai)* | *Even overlapping down to the rests* | Same mechanical `重ねる` = "overlapping" trap! Official JP `ブレス合わせ ハーモニー / 休符まで重ねたい` is about syncing breaths and even the silent rests together. | *Syncing together even through the silent rests* |
 | 0:41:29.02 | *Iki ga agaru supiido myou ni yurumu kuchimoto* | *My breathing is gaining a faster speed and my mouth is strangely relaxed* | Hilariously clinical ML phrasing ("gaining a faster speed", "mouth is strangely relaxed" = an involuntary smile!). | *My breath races faster, and a smile slips across my lips* |
 | 0:41:47.25–0:41:50.27 | *Douki wa daitai shinpuru / Taisetsu to daisuki de* | *My motivation is fairly simple: / I love doing what I do* | "fairly simple" is stiff; misses "precious things & things I love". | *My reason is simple— / Everything I treasure and love* |
 
@@ -136,7 +150,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Driving, guitar-rock coming-of-age solo — Kanon sprinting forward without looking back.*
 - **Summary:** Two spelling typos ("beause", "Everytime"), a literal idiom error ("coming from the right"), and a few stiff lines.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:43:07.12 | *"Ohayou" koe kakeru magarikado no neko* | *"Good morning" is what I call out to the cat by the street corner* | Passive/wordy ("is what I call out to"). | *I call out "Good morning" to the cat around the corner* |
 | 0:44:50.95 | *Honki ni naru kara nakunda yo* | *I'm crying beause I'm getting serious* | Typo "beause" + slightly flat. | *The tears only fall because I'm giving it my all* |
@@ -152,7 +166,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Groovy, danceable, sunlit morning run — light on its feet, confident.*
 - **Summary:** Mostly solid and clean! Two missing JP romaji lines (0:48:07.25, 0:48:14.36), one typo, and a few lines that can flow snappier.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:47:34.93 | *Ame no shizuku kirameiteru* | *The left over raindrops are glistening* | "left over" → "leftover" (or simply "Raindrops are glistening"). | *The leftover raindrops are glistening* |
 | 0:48:07.25 & 0:48:14.36 | *(Missing JP lines)* | *The scenery that passes us by / I can do it because it's me* | JP romaji lines are missing on the first chorus (present in final chorus at 0:50:10.92 & 0:50:17.79). | (Backfill `JP - Nako`: `Surechigau keshiki` and `Dekiru yo watashi nara`.) |
@@ -167,12 +181,12 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Fierce, passionate, protective rock solo — Mei swearing to stand by someone no matter what.*
 - **Summary:** Major mistranslation & spelling double-blunder at the bridge ("our days shatter apart / bare it all"), "apart of fate" typo, and swapped JP/EN order in verse 2.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:51:31.55 (& 0:53:26.40) | *Fuan wa saegitte yaru tatoeba unmei kara mo* | *I'll block out all of your fears, even if they're apart of fate* | Typo "apart of" (means separated from!) instead of "a part of" — AND misses the fierce meaning ("even against fate itself"). | *I'll shield you from every fear—even from fate itself* |
 | 0:51:39.97 | *Utsurikawaru sekai ni makenna! Kyou mo* | *Don't lose to this ever-changing world - not today, either!* | Spaced hyphen → em dash. | *Don't lose to this ever-changing world—not today!* |
 | 0:52:01.26–0:52:04.52 | *Nakama tte yatsu ni natte irunda / Jibun igai ni "hikare!" to inoru toki* | *When you start wishing for someone else to shine bright, / That's when you've become a true friend* | Note: EN reverses the two JP lines (good for English flow, just verify timing feels right). | (Flows well as-is; keep or tweak lightly.) |
-| 0:53:01.59–0:53:10.01 | *Hibi warete shimatte mo sa / Uketome kitte miseru tte / Kowarenai tafu na utsuwa / Taiyou ga hoshii no nara* | *Even if our days shatter apart, / I'll show you I can bare it all / If what you want is the sun, / Then you'll need to be a vessel that never breaks* | CRITICAL DOUBLE BLUNDER: (1) `Hibi warete` (ひび割れて) = "cracked" (matching `utsuwa` = vessel!), NOT `日々` ("days")! (2) "bare it all" (get naked!) is a typo for "bear it all"! Also lines 3–4 flip JP order. | *Even if I crack along the way, / I'll take it all and bear the weight— / An unbreakable, tough vessel / If the sun is what you want,* |
+| 0:53:01.59–0:53:10.01 | *ひび割れてしまってもさ / 受け止め切ってみせるって / 壊れないタフな器 / 太陽が欲しいのなら* | *Even if our days shatter apart, / I'll show you I can bare it all / If what you want is the sun, / Then you'll need to be a vessel that never breaks* | CRITICAL DOUBLE BLUNDER (confirmed via official JP lyrics): (1) `ひび割れて` = "cracked" (matching `器` = vessel), NOT `日々` ("days")! (2) "bare it all" (get naked!) is a typo for "bear it all"! | *Even if I crack along the way, / I'll take it all and bear the weight— / An unbreakable, tough vessel / If the sun is what you want,* |
 
 ## M09. FANTASTiC
 
@@ -182,7 +196,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Flirty, confident, playful cat-and-mouse electro-pop duet.*
 - **Summary:** Multiple broken fragments ("FANTASTiC! Is definitely about me.") and serious mistranslations in the outro (`tsuyogari` = acting tough, NOT "wanting to be strong").
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:54:13.92 (& 0:54:21.31) | *FANTASTiC zettai watashi datte* | *FANTASTiC! Is definitely about me.* | Broken grammar fragment ("Is definitely about me."). | *FANTASTiC—that's definitely me!* |
 | 0:54:25.01 | *Bibibitto kuru desho?* | *Doesn't that make you nervous?* | Wrong idiom! `ビビビッとくる` = feeling an electric spark / instant click, NOT nervousness. | *Feel that spark, don't you?* |
@@ -199,7 +213,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Graceful, wistful letter-in-song ballad — Ren writing to her mother/past self about the friends who now walk beside her.*
 - **Summary:** Contains another literal `kasanaru` = "overlapping", inverted EN/JP pairing at 0:56:50, and harsh word choice ("commotion") for gentle rustling leaves.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 0:56:50.95–0:56:57.85 | *Kisetsu ni sou you ni bukiyou sa / Sukoshi kokufuku shita kyou kono goro desu* | *These days, I've been slowly overcoming my awkwardness / It's as if I'm keeping in step with the seasons* | EN lines are inverted relative to JP; flows smoothly if re-ordered gently. | *Moving in step with the passing seasons, / I've been slowly outgrowing my awkwardness these days* |
 | 0:57:11.52 | *Ikutsu mo soba de kasanatte iku no* | *There are so many footsteps beside me, overlapping as we go* | Mechanical `kasanaru` = "overlapping" breaks the tender ballad mood. | *So many footsteps fall in step right beside mine* |
@@ -214,13 +228,13 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Colorful, paint-splashed, joyous leap-of-faith anthem.*
 - **Summary:** Home of the flagship ML blunder ("The overlapping shall START NOW!"), plus "want-to-challenge hearts" and "obsessed with drawing things together".
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:00:30.11 | *Chousen suru kokoro wa ne ryoute ni daite ikou yo* | *Let's hold our want-to-challenge hearts with both hands* | Textbook clunky JP-to-EN compound ("want-to-challenge hearts"). | *Let's hold this daring heart close in both hands* |
 | 1:01:02.13 | *Rakugaki ni ukabiagaru chizu ima da!* | *A map emerges from the graffiti; the time is now!* | "graffiti" feels edgy/urban; `rakugaki` here is playful "doodles / sketches" on a canvas. | *A map appears out of our doodles—now's the time!* |
 | 1:02:04.80 | *Tokimeki de nurikaeta* | *So, I repainted these things with our happiness in mind* | Over-wordy and flat ("repainted these things with our happiness in mind"). | *I painted it all over with excitement* |
 | 1:03:05.56 | *Muchuu ni natte minna de egaku ima!* | *Now we're all obsessed with drawing things together!* | Turns a joyful climactic chorus into sounding weirdly fixated ("obsessed with drawing things"). | *Lost in the moment, painting our future together!* |
-| 1:03:39.20 | *Kasanaru START!* | *The overlapping shall START NOW!* | FLAGSHIP ML BLUNDER: Mechanical, archaic ("shall"), and completely disconnected from the emotional finale right after "Everyone's thoughts (are sparkling!)". | *Our hearts connect—and NOW WE START! (or: Our thoughts come together—START NOW!)* |
+| 1:03:39.20 | *（みんなの想いが）キラリ！ / （かさなる START！）* | *The overlapping shall START NOW!* | FLAGSHIP ML BLUNDER: Official JP is `（みんなの想いが）キラリ！ / （かさなる START！）` — "overlapping shall" is mechanical/archaic and breaks the emotional finale. | *Our hearts connect—and NOW WE START! (or: Our feelings come together—START NOW!)* |
 
 ## M12. Just woo!!
 
@@ -230,7 +244,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Glamorous, cheeky, self-love city-pop solo — peak Sumire confidence!*
 - **Summary:** Really fun, strong translation overall! Just a couple stiff lines that can sound even punchier in Sumire's diva voice.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:04:30.04 | *Yuugenjikkou chuu no yumemiru Fighter* | *Currently making good on every word, I'm a dream-chasing fighter* | "Currently making good on every word" reads like a resume bullet. | *Walking the talk every day—a dream-chasing fighter* |
 | 1:04:37.67 | *Rensenrenshou koushin makeru ki shinai no* | *I'm updating my winning streak, I don't feel like I could lose* | "updating my winning streak" sounds like software; "extending" or "racking up" hits way better. | *Extending my winning streak—no chance I'll lose!* |
@@ -244,7 +258,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Slick, teasing, high-stakes card-game/casino electro-swing — mysterious Tomari charm.*
 - **Summary:** Very strong localization! Only minor punctuation/flow tweaks.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:07:49.20–1:07:52.94 | *Gofun de oyogidasu me ni / Yusaburi kakeru hohoemi de* | *With a single smile, that stirs the eyes / Already about to swim in a pool of tears* | Extra comma after "smile" + `me ga oyogu` means darting/nervous eyes (not crying in a pool of tears!). | *Eyes already darting after five minutes— / Shaken by a single smile* |
 | 1:08:16.73 | *3・2・1 de Bomb!* | *3・2・1 de Bomb!* | Untranslated Japanese particle "de" left in EN line. | *3, 2, 1—and Bomb!* |
@@ -258,7 +272,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Ethereal, introspective synth-ballad — quiet emotion blossoming into light.*
 - **Summary:** Very clean and atmospheric. Just 3 small grammatical/flow polishes.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:11:22.96 | *Wakari hajimeteru kamo* | *And worrying maybe I'm starting to understand* | Missing comma after "worrying" (flows from 1:11:18.57). | *And worrying, maybe I'm starting to understand* |
 | 1:12:45.50 | *Hisoka ni kitai komete* | *What kind of version of myself I will become* | Wordy ("What kind of version of myself"). | *What kind of person I'll become* |
@@ -272,7 +286,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Heartfelt, determined ballad about choosing your own path and refusing to let go of your dream (with a Chinese lyric peak!).*
 - **Summary:** Really strong emotional translation overall (and the Chinese line at 1:18:10.53 lands beautifully!). Just 3 small flow polishes.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:15:19.64 | *"Minna" no naka ni jibun mo mazete* | *I want to include myself into "everyone"* | Awkward preposition ("include ... into" → "include ... in"). | *I want to count myself in with "everyone" too* |
 | 1:17:28.28 | *Idonde iku sore ga fandamentaru* | *I can take it head-on, and that's the fundamental thing* | "the fundamental thing" sounds flat compared to the cleaner chorus hook. | *Taking it head-on—that's fundamental* |
@@ -286,7 +300,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Whirlwind, dizzy, comedic adventure pop — playful panic and excitement.*
 - **Summary:** CRITICAL SCRIPT BUGS: Two lines left in raw Japanese hiragana on the EN track (`うぃーっす~!`, `ぱたり`), AND EN/JP tracks are literally SWAPPED at 1:22:20.76 (`Uso!` in EN / `No way!` in JP)!
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:20:21.83 | *Atto iu ma ni uzu no naka* | *And just like that, we're in the midst of an eddy of wind* | "an eddy of wind" sounds like a meteorology textbook. | *Before we know it, we're swept up in a whirlwind!* |
 | 1:21:38.57 | *(Chisato catchphrase)* | *うぃーっす~!* | UNTRANSLATED JAPANESE left in the `EN - Nako` track! | *Uissu~!* |
@@ -302,7 +316,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Tender, nostalgic, scrapbook-of-memories pop ballad — Natsumi's soft, sincere side.*
 - **Summary:** Very warm, emotionally resonant translation! Only a few light polishes (doubled `sparkle-sparkle` / `brightly-brightly`, quotation punctuation).
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:24:49.27 (& 1:26:17.54) | *Hashiru no! Mata hitomi kirakira hikaru you ni* | *I'm running again! To find that sparkle-sparkle in your eyes once more* | Literal reduplication of `kirakira` ("sparkle-sparkle" / "brightly-brightly" at 1:26:32.62) reads childish in a heartfelt ballad. | *I'm running again—so I can see that sparkle in your eyes once more* |
 | 1:25:40.29 | *Motto ikou yo! Yume o ou no ni shikaku wa iranai!* | *Let's go further! You don't need any qualifications to be able to pursue your dreams!* | "qualifications to be able to pursue" sounds like HR/job-posting copy. | *Let's keep going! You don't need permission to chase your dreams!* |
@@ -316,7 +330,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Sunny, bouncy, marching-along walk song — pure Kinako optimism.*
 - **Summary:** Charming overall, with one classic literal mistranslation ("It's like a lie" for `Uso mitai` = "Unbelievable!"), an inverted EN/JP pair, and a grammar slip.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:28:55.93 | *Dochira mo namahanka ja NO* | *Neither of them are half-hearted* | Grammar ("Neither ... is") + slightly flat. | *I'm not half-assing either one—no way! (or: Neither one is half-hearted!)* |
 | 1:29:11.74–1:29:14.53 | *Tekuteku madamada ikanakya / Kimochi shirushita nooto* | *Step by step, I'm being guided by my notebook of feelings / But, I've still got a long way to go* | EN lines are flipped relative to JP + extra comma after "But". | *Step by step, I've still got a long way to go / Guided by this notebook of my feelings* |
@@ -331,7 +345,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Chaotic, rapid-fire, hilarious after-school friend-group banter pop!*
 - **Summary:** Several mistranslations that kill the fun banter ("Confrontation is the only way", "I only do things when they're important", "I may love it, but there's so much happening"), plus typos (`note-book`, `Everyday`, UK `spiralling`).
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:31:48.13 | *Risou o kanaeru seikouhou (eiei oo!)* | *Confrontation is the only way to make your ideals happen (ei-ei-oh!)* | Mistranslation! `正攻法` (seikouhou) = "the straight-and-narrow / honest frontal approach", NOT "confrontation". | *Going straight at it is how you make dreams happen! (Heave-ho!)* |
 | 1:32:06.26 | *Nooto no peeji ga fuyaketeru* | *The pages in my note-book are smudged* | Typo "note-book" → "notebook" (and `fuyaketeru` = soggy/wrinkled from the water bottle on the next line!). | *My notebook pages are all soggy* |
@@ -348,7 +362,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *High-energy Japanese matsuri / festival banger — loud, joyous, hype!*
 - **Summary:** Contains ANOTHER literal `kasanaru` = "Our feelings overlap" (×2!), a literal mistranslation of `furikitte` ("Shake it off (the barometer)"), and awkward "y'all, yay!"
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:34:59.84 | *Mou uwagi nugisutete ikitai yo ne iee! Tanoshimou ne!* | *We just wanna throw off our coats, y'all, yay! And let's have a ball!* | "y'all, yay!" reads awkwardly clunky. | *Toss off our jackets and let loose—yeah! Let's have a blast!* |
 | 1:35:26.26 (& 1:36:16.03) | *Kimochi ga kasanatta Chance Way!* | *Our feelings overlap, chance way!* | Same mechanical `kasanaru` = "overlap" trap! In a festival hype chorus, "come together" / "become one" hits 10× harder. | *Our hearts beat as one—Chance Way!* |
@@ -363,7 +377,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Iconic Season 1 OP — pure, exhilarating origin-story anthem.*
 - **Summary:** Clean, faithful, and emotionally strong! Just 2 small wording polishes.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:43:46.09 | *Kimetanda honki sa!* | *That's what I decided, so I'll make it happen* | Slightly wordy for a punchy line. | *I've made up my mind—I'm all in!* |
 | 1:44:16.24 | *Yume to yume ga hikare atte hajimaru yo* | *Our dreams start interweaving with one another* | "interweaving with one another" is a touch stiff. | *Our dreams pull together, and here we begin* |
@@ -376,7 +390,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Season 2 OP — fierce, soaring determination.*
 - **Summary:** One major tone inversion ("We're dreaming, because that's all we can do"!) plus casing errors at 1:45:26.91.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:45:26.91 | *Junbi wa ii kana ima sugu Start up!* | *Are you ready? start up! right now!* | Lowercase "start" and "right" after `?` and `!`. | *Are you ready? Start up! Right now!* |
 | 1:45:46.12 | *Yumemite seiippai sa* | *We're dreaming, because that's all we can do* | MAJOR TONE INVERSION! Sounds resigned/defeated — `夢見て精一杯さ` means "Dreaming with everything we've got!" | *Dreaming with everything we've got!* |
@@ -390,7 +404,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Season 3 OP — triumphant unity and warmth.*
 - **Summary:** Very clean and heartfelt overall. Only 2 tiny polish items.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:46:40.05 | *Tada mune ga takanatte* | *Because it makes our hearts pump* | "hearts pump" sounds slightly clinical compared to "hearts race". | *Just because our hearts are racing* |
 | 1:47:37.17 | *Itsudatte bokura hitotsu da yo Let's dream!* | *To always be as one, Let's dream!* | Comma splice before capitalized "Let's". | *To always be as one—let's dream!* |
@@ -403,7 +417,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Euphoric, celebratory finale of the anime OP medley.*
 - **Summary:** Really nice energy! One slightly robotic calque at 1:49:18.99 (`encounter an everyday`).
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:48:24.06 | *Tsutaetain da massugu ni* | *I just want to tell you how happy I am* | Slightly misses `massugu ni` ("straight from the heart") leading into the next line. | *I want to tell you, straight from the heart,* |
 | 1:49:18.99–1:49:23.57 | *Konna ni wakuwaku suru mainichi ni / Deau nante!* | *After all, we managed to encounter an everyday / Filled with excitement!* | "encounter an everyday" is a classic literal JP noun calque (`毎日` = every day). | *Who knew we'd find days like these— / Every single one bursting with excitement!* |
@@ -416,7 +430,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Gentle, glowing main-set closer — singing together with the audience, pure warmth.*
 - **Summary:** Generally heartfelt, with a few literal/awkward spots ("reflect upon this moment", grammar slip "And goes beyond fun", "When something strange happens").
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 1:58:36.09 | *Kono shunkan kimi to kamishimerun da* | *I'm going to reflect upon this moment with you* | "reflect upon" is stiff/essay-like; `kamishimeru` = "savor / treasure". | *I'm going to savor this moment with you* |
 | 1:58:50.71 | *Tanoshii o koete* | *And goes beyond fun* | Grammar mismatch with plural "These small twinkles ... Meet ... And goes". | *And turn into something even greater than joy* |
@@ -432,7 +446,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Bittersweet, golden-hour summer sunset ballad (live debut!) — deeply nostalgic and intimate.*
 - **Summary:** Sweet overall, with a subject-verb error ("voice ... say"), awkward "remains so hot", a spaced hyphen, a romaji spacing bug, and a couple stiff phrasing spots.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 2:10:40.59 | *Higurashi no koe natsu ga mousugu owaru* | *The voice of the evening cicadas say: "Summer is ending soon"* | Subject-verb error ("voice ... say" → "says", or "Evening cicadas sing..."). | *The evening cicadas sing, "Summer is almost over"* |
 | 2:10:56.57 | *Konna ni atsui mama da* | *My heart still remains so hot* | "remains so hot" sounds awkward/clinical; `atsui` here = burning bright / still so warm. | *My heart is still burning so warm* |
@@ -448,9 +462,9 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Fierce, fiery, high-octane rock anthem — pushing past limits, refusing to settle.*
 - **Summary:** One big mistranslation (`Aishite shinjitetai ya` misread as "no, I don't want this"!), two typos (`want to easy way`, `constrast`), and notably proof at 2:16:14.10 that `kasanari` works great as "connection"!
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
-| 2:14:17.27 | *Aishite shinjitetai ya* | *I loved and trusted you, no, I don't want this* | MAJOR MISTRANSLATION! `〜たいや` is colloquial `〜たい` ("want to") + particle `や`, NOT `嫌 (iya)` ("I don't want this")! Connects to previous line (hands & feet moving on their own). | *I want to love and believe in every part of it* |
+| 2:14:17.27 | *勝手に動く手足を / 愛して信じてたいや (Aishite shinjitetai ya)* | *I loved and trusted you, no, I don't want this* | MAJOR MISTRANSLATION (confirmed via official JP lyrics): `愛して信じてたいや` = colloquial `〜たい` ("want to") + `や`, referring to `勝手に動く手足を` (hands & feet moving on their own) — NOT `嫌` ("I don't want this")! | *I want to love and trust them completely* |
 | 2:14:34.44 | *Maze saitan kyori erabanai puraido de* | *Maze; I don't want to easy way out, I'd rather keep my pride and get lost* | Typo: "want to easy way" → "want the easy way". | *Maze—too proud for shortcuts, I'll take the long way round* |
 | 2:15:42.08 | *Egao to namida wa kontorasuto de hikaru* | *Smiles and tears shine brighter because they constrast each other* | Typo: "constrast" → "contrast". | *Smiles and tears shine brighter in contrast* |
 | 2:16:14.10 | *Kanjite iru kimi to no kasanari* | *I can feel it, this connection with you* | GREAT REFERENCE EXAMPLE: Notice how `kasanari` here is translated emotionally as "connection with you" instead of mechanical "overlapping" — this is the exact bar we should aim for in M05, M10, M11, and M20! | (Keep — great example of flow-first translation!) |
@@ -464,7 +478,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Sweeping, tear-jerker emotional ballad — the heart of Liella!'s journey.*
 - **Summary:** Notice 2:46:58.55 already translates `kasanete` naturally as "come together"! Only a handful of minor flow polishes to make the emotional peak soar even higher.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 2:47:19.36 | *Okubyou dakara ganbareta* | *I was able to do my best because I was timid* | Stiff/clinical ("I was able to ... because I was timid"). | *It was because I was scared that I pushed so hard* |
 | 2:48:07.56 | *Motto ne egao de ite hoshii kara haruka tooku mezasunda* | *I want you to continue to smile even more, so I'm going to try to go even further* | Very wordy (80 chars) and hedged ("continue to", "going to try to"). | *I want to keep seeing you smile, so I'll reach even farther* |
@@ -479,7 +493,7 @@ Mirrors the [Songs QC tab](https://docs.google.com/document/d/1WTPhgmu-zmn2m3Yh1
 - **Tone / Vibe:** *Bright, uplifting closer — every day is a brand-new start line.*
 - **Summary:** Mostly smooth, with one peak mechanical ML line ("with our legs we'll jump right into wherever we go"), a couple wordy lines, and a leading space typo at 2:53:15.27.
 
-| Timestamp | *JP (Romaji)* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
+| Timestamp | *Official JP / Romaji* | *Current EN* | Issue / Notes | *Suggested Flow-First EN* |
 |---|---|---|---|---|
 | 2:52:42.44 (& 2:54:34.22) | *Itsudatte omoi tattara sono hi ga hajimari no Day1* | *No matter when you set your mind on it, that day will be the start of your Day1* | Wordy (80 chars) and redundant ("start of your Day1"). | *Whenever you make up your mind, that's your Day1!* |
 | 2:53:15.27 | *Bokura dake ga wakaru aizu awasete iku chuuningu* | * It's a signal that only we understand, bringing us together in tune* | Leading space typo before "It's". | *A signal only we understand, tuning us in sync* |
